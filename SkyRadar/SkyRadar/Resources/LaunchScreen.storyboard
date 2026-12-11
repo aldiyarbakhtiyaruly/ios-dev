@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23000" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" launchScreen="YES" initialViewController="SKY-00-911">
+    <device id="retina6_12" orientation="portrait" appearance="dark" />
+    <dependencies>
+        <deployment identifier="iOS" />
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23000" />
+        <capability name="Safe area layout guides" minToolsVersion="9.0" />
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0" />
+    </dependencies>
+    <scenes>
+        <scene sceneID="SKY-00-910">
+            <objects>
+                <viewController id="SKY-00-911" sceneMemberID="viewController">
+                    <view id="SKY-00-914" key="view">
+                        <rect key="frame" x="0" y="0" width="393" height="852" />
+                        <subviews>
+                            <stackView id="SKY-00-916" translatesAutoresizingMaskIntoConstraints="NO" axis="vertical" spacing="12">
+                                <subviews>
+                                    <imageView id="SKY-00-920" translatesAutoresizingMaskIntoConstraints="NO" image="airplane.circle" catalog="system" contentMode="scaleAspectFit" userInteractionEnabled="NO">
+                                        <color key="tintColor" red="0.1843137254901961" green="0.5686274509803921" blue="0.9411764705882353" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                        <constraints>
+                                            <constraint id="SKY-00-921" firstAttribute="height" constant="110" priority="999" />
+                                        </constraints>
+                                    </imageView>
+                                    <label id="SKY-00-922" translatesAutoresizingMaskIntoConstraints="NO" text="SkyRadar" numberOfLines="1" textAlignment="center" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                        <color key="textColor" red="0.9450980392156862" green="0.9607843137254902" blue="0.9764705882352941" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                        <fontDescription key="fontDescription" type="system" pointSize="37" weight="bold" />
+                                    </label>
+                                    <label id="SKY-00-923" translatesAutoresizingMaskIntoConstraints="NO" text="LIVE FLIGHT TRACKER" numberOfLines="1" textAlignment="center" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                        <color key="textColor" red="0.5137254901960784" green="0.7490196078431373" blue="1.0" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                        <fontDescription key="fontDescription" type="system" pointSize="11" weight="bold" />
+                                    </label>
+                                    <label id="SKY-00-924" translatesAutoresizingMaskIntoConstraints="NO" text="Explore the skies." numberOfLines="1" textAlignment="center" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                        <color key="textColor" red="0.5725490196078431" green="0.6431372549019608" blue="0.7294117647058823" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                        <fontDescription key="fontDescription" type="system" pointSize="16" />
+                                    </label>
+                                </subviews>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide id="SKY-00-915" key="safeArea" />
+                        <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                        <constraints>
+                            <constraint id="SKY-00-917" firstItem="SKY-00-916" firstAttribute="centerX" secondItem="SKY-00-915" secondAttribute="centerX" />
+                            <constraint id="SKY-00-918" firstItem="SKY-00-916" firstAttribute="centerY" secondItem="SKY-00-915" secondAttribute="centerY" constant="-12" />
+                            <constraint id="SKY-00-919" firstItem="SKY-00-915" firstAttribute="trailing" secondItem="SKY-00-916" secondAttribute="trailing" constant="16" relation="greaterThanOrEqual" />
+                        </constraints>
+                    </view>
+                </viewController>
+                <placeholder id="SKY-00-912" placeholderIdentifier="IBFirstResponder" userLabel="First Responder" sceneMemberID="firstResponder" />
+            </objects>
+            <point key="canvasLocation" x="510" y="0" />
+        </scene>
+    </scenes>
+    <resources>
+        <image name="airplane.circle" catalog="system" width="128" height="128" />
+    </resources>
+</document>
