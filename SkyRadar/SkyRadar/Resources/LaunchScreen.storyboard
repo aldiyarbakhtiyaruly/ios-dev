@@ -16,22 +16,24 @@
                         <subviews>
                             <stackView id="SKY-00-916" translatesAutoresizingMaskIntoConstraints="NO" axis="vertical" spacing="12">
                                 <subviews>
-                                    <imageView id="SKY-00-920" translatesAutoresizingMaskIntoConstraints="NO" image="airplane.circle" catalog="system" contentMode="scaleAspectFit" userInteractionEnabled="NO">
-                                        <color key="tintColor" red="0.1843137254901961" green="0.5686274509803921" blue="0.9411764705882353" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                    <imageView id="SKY-00-920" translatesAutoresizingMaskIntoConstraints="NO" image="LaunchLogo" contentMode="scaleAspectFit" userInteractionEnabled="NO">
                                         <constraints>
                                             <constraint id="SKY-00-921" firstAttribute="height" constant="110" priority="999" />
                                         </constraints>
                                     </imageView>
-                                    <label id="SKY-00-922" translatesAutoresizingMaskIntoConstraints="NO" text="SkyRadar" numberOfLines="1" textAlignment="center" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                    <label id="SKY-00-922" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="SkyRadar" numberOfLines="1" textAlignment="center" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                         <color key="textColor" red="0.9450980392156862" green="0.9607843137254902" blue="0.9764705882352941" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                        <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                         <fontDescription key="fontDescription" type="system" pointSize="37" weight="bold" />
                                     </label>
-                                    <label id="SKY-00-923" translatesAutoresizingMaskIntoConstraints="NO" text="LIVE FLIGHT TRACKER" numberOfLines="1" textAlignment="center" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                    <label id="SKY-00-923" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="LIVE FLIGHT TRACKER" numberOfLines="1" textAlignment="center" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                         <color key="textColor" red="0.5137254901960784" green="0.7490196078431373" blue="1.0" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                        <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                         <fontDescription key="fontDescription" type="system" pointSize="11" weight="bold" />
                                     </label>
-                                    <label id="SKY-00-924" translatesAutoresizingMaskIntoConstraints="NO" text="Explore the skies." numberOfLines="1" textAlignment="center" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                    <label id="SKY-00-924" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="Explore the skies." numberOfLines="1" textAlignment="center" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                         <color key="textColor" red="0.5725490196078431" green="0.6431372549019608" blue="0.7294117647058823" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                        <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                         <fontDescription key="fontDescription" type="system" pointSize="16" />
                                     </label>
                                 </subviews>
@@ -52,6 +54,6 @@
         </scene>
     </scenes>
     <resources>
-        <image name="airplane.circle" catalog="system" width="128" height="128" />
+        <image name="LaunchLogo" width="128" height="128" />
     </resources>
 </document>

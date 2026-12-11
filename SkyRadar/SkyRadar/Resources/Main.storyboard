@@ -69,8 +69,9 @@
                                                     <action id="SKY-00-402" selector="chooseRegion:" destination="SKY-00-013" eventType="touchUpInside" />
                                                 </connections>
                                             </button>
-                                            <label id="SKY-00-403" translatesAutoresizingMaskIntoConstraints="NO" text="LIVE" numberOfLines="1" textAlignment="center" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                            <label id="SKY-00-403" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="LIVE" numberOfLines="1" textAlignment="center" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                 <color key="textColor" red="0.4" green="0.8274509803921568" blue="0.6745098039215687" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                 <constraints>
                                                     <constraint id="SKY-00-404" firstAttribute="width" constant="66" priority="999" />
                                                 </constraints>
@@ -116,12 +117,14 @@
                                                 <subviews>
                                                     <stackView id="SKY-00-423" translatesAutoresizingMaskIntoConstraints="NO" spacing="12">
                                                         <subviews>
-                                                            <label id="SKY-00-428" translatesAutoresizingMaskIntoConstraints="NO" text="0 Total" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                            <label id="SKY-00-428" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="0 Total" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                 <color key="textColor" red="0.9450980392156862" green="0.9607843137254902" blue="0.9764705882352941" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                 <fontDescription key="fontDescription" type="system" pointSize="12" weight="semibold" />
                                                             </label>
-                                                            <label id="SKY-00-429" translatesAutoresizingMaskIntoConstraints="NO" text="0 Airborne" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                            <label id="SKY-00-429" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="0 Airborne" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                 <color key="textColor" red="0.5137254901960784" green="0.7490196078431373" blue="1.0" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                 <fontDescription key="fontDescription" type="system" pointSize="12" weight="semibold" />
                                                             </label>
                                                         </subviews>
@@ -161,8 +164,9 @@
                                             </userDefinedRuntimeAttribute>
                                         </userDefinedRuntimeAttributes>
                                     </view>
-                                    <label id="SKY-00-433" translatesAutoresizingMaskIntoConstraints="NO" text="Waiting for OpenSky Network" numberOfLines="0" textAlignment="natural" lineBreakMode="wordWrap" adjustsFontSizeToFit="NO">
+                                    <label id="SKY-00-433" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="Waiting for OpenSky Network" numberOfLines="0" textAlignment="natural" lineBreakMode="wordWrap" adjustsFontSizeToFit="NO">
                                         <color key="textColor" red="0.5725490196078431" green="0.6431372549019608" blue="0.7294117647058823" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                        <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                         <fontDescription key="fontDescription" type="system" pointSize="11" />
                                     </label>
                                     <view id="SKY-00-434" translatesAutoresizingMaskIntoConstraints="NO" clipsSubviews="YES">
@@ -171,55 +175,64 @@
                                                 <subviews>
                                                     <stackView id="SKY-00-440" translatesAutoresizingMaskIntoConstraints="NO" spacing="8" alignment="center">
                                                         <subviews>
-                                                            <label id="SKY-00-441" translatesAutoresizingMaskIntoConstraints="NO" text="SKY214" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75" horizontalHuggingPriority="249">
+                                                            <label id="SKY-00-441" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="SKY214" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75" horizontalHuggingPriority="249">
                                                                 <color key="textColor" red="0.5725490196078431" green="0.6431372549019608" blue="0.7294117647058823" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                 <color key="highlightedColor" red="0.9450980392156862" green="0.9607843137254902" blue="0.9764705882352941" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
                                                                 <fontDescription key="fontDescription" type="system" pointSize="18" weight="bold" />
                                                             </label>
-                                                            <label id="SKY-00-442" translatesAutoresizingMaskIntoConstraints="NO" text="Airborne" numberOfLines="1" textAlignment="right" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                            <label id="SKY-00-442" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="Airborne" numberOfLines="1" textAlignment="right" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                 <color key="textColor" red="0.5137254901960784" green="0.7490196078431373" blue="1.0" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                 <fontDescription key="fontDescription" type="system" pointSize="12" weight="semibold" />
                                                             </label>
                                                         </subviews>
                                                     </stackView>
-                                                    <label id="SKY-00-443" translatesAutoresizingMaskIntoConstraints="NO" text="ICAO24 · Switzerland" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                    <label id="SKY-00-443" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="ICAO24 · Switzerland" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                         <color key="textColor" red="0.5725490196078431" green="0.6431372549019608" blue="0.7294117647058823" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                        <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                         <fontDescription key="fontDescription" type="system" pointSize="11" />
                                                     </label>
                                                     <stackView id="SKY-00-444" translatesAutoresizingMaskIntoConstraints="NO" spacing="8" distribution="fillEqually">
                                                         <subviews>
                                                             <stackView id="SKY-00-445" translatesAutoresizingMaskIntoConstraints="NO" axis="vertical" spacing="3">
                                                                 <subviews>
-                                                                    <label id="SKY-00-446" translatesAutoresizingMaskIntoConstraints="NO" text="ALTITUDE" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                                    <label id="SKY-00-446" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="ALTITUDE" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                         <color key="textColor" red="0.5725490196078431" green="0.6431372549019608" blue="0.7294117647058823" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                        <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                         <fontDescription key="fontDescription" type="system" pointSize="10" weight="semibold" />
                                                                     </label>
-                                                                    <label id="SKY-00-447" translatesAutoresizingMaskIntoConstraints="NO" text="N/A" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                                    <label id="SKY-00-447" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="N/A" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                         <color key="textColor" red="0.9450980392156862" green="0.9607843137254902" blue="0.9764705882352941" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                        <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                         <fontDescription key="fontDescription" type="system" pointSize="17" weight="semibold" />
                                                                     </label>
                                                                 </subviews>
                                                             </stackView>
                                                             <stackView id="SKY-00-448" translatesAutoresizingMaskIntoConstraints="NO" axis="vertical" spacing="3">
                                                                 <subviews>
-                                                                    <label id="SKY-00-449" translatesAutoresizingMaskIntoConstraints="NO" text="SPEED" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                                    <label id="SKY-00-449" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="SPEED" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                         <color key="textColor" red="0.5725490196078431" green="0.6431372549019608" blue="0.7294117647058823" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                        <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                         <fontDescription key="fontDescription" type="system" pointSize="10" weight="semibold" />
                                                                     </label>
-                                                                    <label id="SKY-00-450" translatesAutoresizingMaskIntoConstraints="NO" text="N/A" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                                    <label id="SKY-00-450" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="N/A" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                         <color key="textColor" red="0.9450980392156862" green="0.9607843137254902" blue="0.9764705882352941" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                        <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                         <fontDescription key="fontDescription" type="system" pointSize="17" weight="semibold" />
                                                                     </label>
                                                                 </subviews>
                                                             </stackView>
                                                             <stackView id="SKY-00-451" translatesAutoresizingMaskIntoConstraints="NO" axis="vertical" spacing="3">
                                                                 <subviews>
-                                                                    <label id="SKY-00-452" translatesAutoresizingMaskIntoConstraints="NO" text="HEADING" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                                    <label id="SKY-00-452" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="HEADING" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                         <color key="textColor" red="0.5725490196078431" green="0.6431372549019608" blue="0.7294117647058823" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                        <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                         <fontDescription key="fontDescription" type="system" pointSize="10" weight="semibold" />
                                                                     </label>
-                                                                    <label id="SKY-00-453" translatesAutoresizingMaskIntoConstraints="NO" text="N/A" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                                    <label id="SKY-00-453" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="N/A" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                         <color key="textColor" red="0.9450980392156862" green="0.9607843137254902" blue="0.9764705882352941" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                        <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                         <fontDescription key="fontDescription" type="system" pointSize="17" weight="semibold" />
                                                                     </label>
                                                                 </subviews>
@@ -346,8 +359,9 @@
                                     </button>
                                     <stackView id="SKY-00-484" translatesAutoresizingMaskIntoConstraints="NO" spacing="6" alignment="center">
                                         <subviews>
-                                            <label id="SKY-00-485" translatesAutoresizingMaskIntoConstraints="NO" text="0 aircraft" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75" horizontalHuggingPriority="240">
+                                            <label id="SKY-00-485" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="0 aircraft" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75" horizontalHuggingPriority="240">
                                                 <color key="textColor" red="0.5725490196078431" green="0.6431372549019608" blue="0.7294117647058823" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                 <fontDescription key="fontDescription" type="system" pointSize="12" />
                                             </label>
                                             <button id="SKY-00-486" translatesAutoresizingMaskIntoConstraints="NO" buttonType="system">
@@ -415,12 +429,14 @@
                                                                                         </imageView>
                                                                                         <stackView id="SKY-00-513" translatesAutoresizingMaskIntoConstraints="NO" axis="vertical" spacing="2">
                                                                                             <subviews>
-                                                                                                <label id="SKY-00-514" translatesAutoresizingMaskIntoConstraints="NO" text="SKY214" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                                                                <label id="SKY-00-514" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="SKY214" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                                                     <color key="textColor" red="0.9450980392156862" green="0.9607843137254902" blue="0.9764705882352941" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                                                    <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                                                     <fontDescription key="fontDescription" type="system" pointSize="16" weight="semibold" />
                                                                                                 </label>
-                                                                                                <label id="SKY-00-515" translatesAutoresizingMaskIntoConstraints="NO" text="D00001 · Switzerland" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                                                                <label id="SKY-00-515" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="D00001 · Switzerland" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                                                     <color key="textColor" red="0.5725490196078431" green="0.6431372549019608" blue="0.7294117647058823" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                                                    <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                                                     <fontDescription key="fontDescription" type="system" pointSize="12" />
                                                                                                 </label>
                                                                                             </subviews>
@@ -438,29 +454,33 @@
                                                                                     <subviews>
                                                                                         <stackView id="SKY-00-520" translatesAutoresizingMaskIntoConstraints="NO" axis="vertical" spacing="3">
                                                                                             <subviews>
-                                                                                                <label id="SKY-00-521" translatesAutoresizingMaskIntoConstraints="NO" text="ALTITUDE" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                                                                <label id="SKY-00-521" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="ALTITUDE" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                                                     <color key="textColor" red="0.5725490196078431" green="0.6431372549019608" blue="0.7294117647058823" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                                                    <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                                                     <fontDescription key="fontDescription" type="system" pointSize="10" weight="semibold" />
                                                                                                 </label>
-                                                                                                <label id="SKY-00-522" translatesAutoresizingMaskIntoConstraints="NO" text="N/A" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                                                                <label id="SKY-00-522" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="N/A" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                                                     <color key="textColor" red="0.9450980392156862" green="0.9607843137254902" blue="0.9764705882352941" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                                                    <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                                                     <fontDescription key="fontDescription" type="system" pointSize="17" weight="semibold" />
                                                                                                 </label>
                                                                                             </subviews>
                                                                                         </stackView>
                                                                                         <stackView id="SKY-00-523" translatesAutoresizingMaskIntoConstraints="NO" axis="vertical" spacing="3">
                                                                                             <subviews>
-                                                                                                <label id="SKY-00-524" translatesAutoresizingMaskIntoConstraints="NO" text="SPEED" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                                                                <label id="SKY-00-524" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="SPEED" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                                                     <color key="textColor" red="0.5725490196078431" green="0.6431372549019608" blue="0.7294117647058823" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                                                    <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                                                     <fontDescription key="fontDescription" type="system" pointSize="10" weight="semibold" />
                                                                                                 </label>
-                                                                                                <label id="SKY-00-525" translatesAutoresizingMaskIntoConstraints="NO" text="N/A" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                                                                <label id="SKY-00-525" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="N/A" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                                                     <color key="textColor" red="0.9450980392156862" green="0.9607843137254902" blue="0.9764705882352941" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                                                    <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                                                     <fontDescription key="fontDescription" type="system" pointSize="17" weight="semibold" />
                                                                                                 </label>
                                                                                             </subviews>
                                                                                         </stackView>
-                                                                                        <label id="SKY-00-526" translatesAutoresizingMaskIntoConstraints="NO" text="Airborne" numberOfLines="1" textAlignment="center" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75" clipsSubviews="YES">
+                                                                                        <label id="SKY-00-526" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="Airborne" numberOfLines="1" textAlignment="center" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75" clipsSubviews="YES">
                                                                                             <color key="textColor" red="0.4" green="0.8274509803921568" blue="0.6745098039215687" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
                                                                                             <color key="backgroundColor" red="0.11372549019607843" green="0.16862745098039217" blue="0.23921568627450981" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
                                                                                             <constraints>
@@ -475,8 +495,9 @@
                                                                                         </label>
                                                                                     </subviews>
                                                                                 </stackView>
-                                                                                <label id="SKY-00-528" translatesAutoresizingMaskIntoConstraints="NO" text="Last seen" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                                                <label id="SKY-00-528" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="Last seen" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                                     <color key="textColor" red="0.5725490196078431" green="0.6431372549019608" blue="0.7294117647058823" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                                    <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                                     <constraints>
                                                                                         <constraint id="SKY-00-529" firstAttribute="height" constant="13" priority="999" />
                                                                                     </constraints>
@@ -524,8 +545,9 @@
                                                 <subviews>
                                                     <stackView id="SKY-00-547" translatesAutoresizingMaskIntoConstraints="NO" axis="vertical" spacing="10">
                                                         <subviews>
-                                                            <label id="SKY-00-552" translatesAutoresizingMaskIntoConstraints="NO" text="Switzerland" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                            <label id="SKY-00-552" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="Switzerland" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                 <color key="textColor" red="0.5137254901960784" green="0.7490196078431373" blue="1.0" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                 <fontDescription key="fontDescription" type="system" pointSize="12" weight="semibold" />
                                                             </label>
                                                             <stackView id="SKY-00-553" translatesAutoresizingMaskIntoConstraints="NO" spacing="8" alignment="center">
@@ -535,8 +557,9 @@
                                                                             <constraint id="SKY-00-555" firstAttribute="width" constant="24" priority="999" />
                                                                         </constraints>
                                                                     </activityIndicatorView>
-                                                                    <label id="SKY-00-556" translatesAutoresizingMaskIntoConstraints="NO" text="Loading aircraft data…" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                                    <label id="SKY-00-556" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="Loading aircraft data…" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                         <color key="textColor" red="0.5725490196078431" green="0.6431372549019608" blue="0.7294117647058823" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                        <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                         <fontDescription key="fontDescription" type="system" pointSize="13" />
                                                                     </label>
                                                                 </subviews>
@@ -715,16 +738,19 @@
                                                                             <constraint id="SKY-00-599" firstAttribute="height" constant="60" priority="999" />
                                                                         </constraints>
                                                                     </imageView>
-                                                                    <label id="SKY-00-600" translatesAutoresizingMaskIntoConstraints="NO" text="No aircraft found" numberOfLines="0" textAlignment="center" lineBreakMode="wordWrap" adjustsFontSizeToFit="NO">
+                                                                    <label id="SKY-00-600" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="No aircraft found" numberOfLines="0" textAlignment="center" lineBreakMode="wordWrap" adjustsFontSizeToFit="NO">
                                                                         <color key="textColor" red="0.9450980392156862" green="0.9607843137254902" blue="0.9764705882352941" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                        <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                         <fontDescription key="fontDescription" type="system" pointSize="23" weight="bold" />
                                                                     </label>
-                                                                    <label id="SKY-00-601" translatesAutoresizingMaskIntoConstraints="NO" text="Try selecting another region or changing your filters." numberOfLines="0" textAlignment="center" lineBreakMode="wordWrap" adjustsFontSizeToFit="NO">
+                                                                    <label id="SKY-00-601" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="Try selecting another region or changing your filters." numberOfLines="0" textAlignment="center" lineBreakMode="wordWrap" adjustsFontSizeToFit="NO">
                                                                         <color key="textColor" red="0.5725490196078431" green="0.6431372549019608" blue="0.7294117647058823" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                        <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                         <fontDescription key="fontDescription" type="system" pointSize="14" />
                                                                     </label>
-                                                                    <label id="SKY-00-602" translatesAutoresizingMaskIntoConstraints="NO" text="Last successful update unavailable" numberOfLines="0" textAlignment="center" lineBreakMode="wordWrap" adjustsFontSizeToFit="NO">
+                                                                    <label id="SKY-00-602" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="Last successful update unavailable" numberOfLines="0" textAlignment="center" lineBreakMode="wordWrap" adjustsFontSizeToFit="NO">
                                                                         <color key="textColor" red="0.5725490196078431" green="0.6431372549019608" blue="0.7294117647058823" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                        <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                         <fontDescription key="fontDescription" type="system" pointSize="11" />
                                                                     </label>
                                                                     <button id="SKY-00-603" translatesAutoresizingMaskIntoConstraints="NO" buttonType="system">
@@ -799,8 +825,9 @@
                                             </userDefinedRuntimeAttribute>
                                         </userDefinedRuntimeAttributes>
                                     </view>
-                                    <label id="SKY-00-609" translatesAutoresizingMaskIntoConstraints="NO" text="OpenSky Network" numberOfLines="0" textAlignment="natural" lineBreakMode="wordWrap" adjustsFontSizeToFit="NO">
+                                    <label id="SKY-00-609" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="OpenSky Network" numberOfLines="0" textAlignment="natural" lineBreakMode="wordWrap" adjustsFontSizeToFit="NO">
                                         <color key="textColor" red="0.5725490196078431" green="0.6431372549019608" blue="0.7294117647058823" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                        <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                         <fontDescription key="fontDescription" type="system" pointSize="11" />
                                     </label>
                                 </subviews>
@@ -890,8 +917,9 @@
                                                             <action id="SKY-00-648" selector="chooseRegion:" destination="SKY-00-043" eventType="touchUpInside" />
                                                         </connections>
                                                     </button>
-                                                    <label id="SKY-00-649" translatesAutoresizingMaskIntoConstraints="NO" text="Snapshot unavailable" numberOfLines="0" textAlignment="right" lineBreakMode="wordWrap" adjustsFontSizeToFit="NO" horizontalHuggingPriority="240">
+                                                    <label id="SKY-00-649" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="Snapshot unavailable" numberOfLines="0" textAlignment="right" lineBreakMode="wordWrap" adjustsFontSizeToFit="NO" horizontalHuggingPriority="240">
                                                         <color key="textColor" red="0.5725490196078431" green="0.6431372549019608" blue="0.7294117647058823" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                        <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                         <fontDescription key="fontDescription" type="system" pointSize="11" />
                                                     </label>
                                                 </subviews>
@@ -904,12 +932,14 @@
                                                                 <subviews>
                                                                     <stackView id="SKY-00-657" translatesAutoresizingMaskIntoConstraints="NO" axis="vertical" spacing="3">
                                                                         <subviews>
-                                                                            <label id="SKY-00-658" translatesAutoresizingMaskIntoConstraints="NO" text="TOTAL AIRCRAFT" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                                            <label id="SKY-00-658" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="TOTAL AIRCRAFT" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                                 <color key="textColor" red="0.5725490196078431" green="0.6431372549019608" blue="0.7294117647058823" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                                <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                                 <fontDescription key="fontDescription" type="system" pointSize="10" weight="semibold" />
                                                                             </label>
-                                                                            <label id="SKY-00-659" translatesAutoresizingMaskIntoConstraints="NO" text="N/A" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                                            <label id="SKY-00-659" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="N/A" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                                 <color key="textColor" red="0.9450980392156862" green="0.9607843137254902" blue="0.9764705882352941" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                                <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                                 <fontDescription key="fontDescription" type="system" pointSize="17" weight="semibold" />
                                                                             </label>
                                                                         </subviews>
@@ -936,12 +966,14 @@
                                                                 <subviews>
                                                                     <stackView id="SKY-00-666" translatesAutoresizingMaskIntoConstraints="NO" axis="vertical" spacing="3">
                                                                         <subviews>
-                                                                            <label id="SKY-00-667" translatesAutoresizingMaskIntoConstraints="NO" text="AVG. SPEED" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                                            <label id="SKY-00-667" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="AVG. SPEED" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                                 <color key="textColor" red="0.5725490196078431" green="0.6431372549019608" blue="0.7294117647058823" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                                <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                                 <fontDescription key="fontDescription" type="system" pointSize="10" weight="semibold" />
                                                                             </label>
-                                                                            <label id="SKY-00-668" translatesAutoresizingMaskIntoConstraints="NO" text="N/A" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                                            <label id="SKY-00-668" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="N/A" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                                 <color key="textColor" red="0.9450980392156862" green="0.9607843137254902" blue="0.9764705882352941" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                                <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                                 <fontDescription key="fontDescription" type="system" pointSize="17" weight="semibold" />
                                                                             </label>
                                                                         </subviews>
@@ -972,12 +1004,14 @@
                                                                 <subviews>
                                                                     <stackView id="SKY-00-676" translatesAutoresizingMaskIntoConstraints="NO" axis="vertical" spacing="3">
                                                                         <subviews>
-                                                                            <label id="SKY-00-677" translatesAutoresizingMaskIntoConstraints="NO" text="AVG. ALTITUDE" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                                            <label id="SKY-00-677" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="AVG. ALTITUDE" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                                 <color key="textColor" red="0.5725490196078431" green="0.6431372549019608" blue="0.7294117647058823" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                                <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                                 <fontDescription key="fontDescription" type="system" pointSize="10" weight="semibold" />
                                                                             </label>
-                                                                            <label id="SKY-00-678" translatesAutoresizingMaskIntoConstraints="NO" text="N/A" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                                            <label id="SKY-00-678" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="N/A" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                                 <color key="textColor" red="0.9450980392156862" green="0.9607843137254902" blue="0.9764705882352941" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                                <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                                 <fontDescription key="fontDescription" type="system" pointSize="17" weight="semibold" />
                                                                             </label>
                                                                         </subviews>
@@ -1004,12 +1038,14 @@
                                                                 <subviews>
                                                                     <stackView id="SKY-00-685" translatesAutoresizingMaskIntoConstraints="NO" axis="vertical" spacing="3">
                                                                         <subviews>
-                                                                            <label id="SKY-00-686" translatesAutoresizingMaskIntoConstraints="NO" text="AIRBORNE" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                                            <label id="SKY-00-686" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="AIRBORNE" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                                 <color key="textColor" red="0.5725490196078431" green="0.6431372549019608" blue="0.7294117647058823" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                                <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                                 <fontDescription key="fontDescription" type="system" pointSize="10" weight="semibold" />
                                                                             </label>
-                                                                            <label id="SKY-00-687" translatesAutoresizingMaskIntoConstraints="NO" text="N/A" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                                            <label id="SKY-00-687" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="N/A" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                                 <color key="textColor" red="0.9450980392156862" green="0.9607843137254902" blue="0.9764705882352941" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                                <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                                 <fontDescription key="fontDescription" type="system" pointSize="17" weight="semibold" />
                                                                             </label>
                                                                         </subviews>
@@ -1036,8 +1072,9 @@
                                                 <subviews>
                                                     <stackView id="SKY-00-689" translatesAutoresizingMaskIntoConstraints="NO" axis="vertical" spacing="5">
                                                         <subviews>
-                                                            <label id="SKY-00-694" translatesAutoresizingMaskIntoConstraints="NO" text="Aircraft status" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                            <label id="SKY-00-694" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="Aircraft status" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                 <color key="textColor" red="0.9450980392156862" green="0.9607843137254902" blue="0.9764705882352941" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                 <fontDescription key="fontDescription" type="system" pointSize="14" weight="semibold" />
                                                             </label>
                                                             <view id="SKY-00-695" translatesAutoresizingMaskIntoConstraints="NO" customClass="StatisticsChartView" customModule="SkyRadar" customModuleProvider="target">
@@ -1065,8 +1102,9 @@
                                                 <subviews>
                                                     <stackView id="SKY-00-698" translatesAutoresizingMaskIntoConstraints="NO" axis="vertical" spacing="5">
                                                         <subviews>
-                                                            <label id="SKY-00-703" translatesAutoresizingMaskIntoConstraints="NO" text="Aircraft by Altitude" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                            <label id="SKY-00-703" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="Aircraft by Altitude" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                 <color key="textColor" red="0.9450980392156862" green="0.9607843137254902" blue="0.9764705882352941" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                 <fontDescription key="fontDescription" type="system" pointSize="14" weight="semibold" />
                                                             </label>
                                                             <view id="SKY-00-704" translatesAutoresizingMaskIntoConstraints="NO" customClass="StatisticsChartView" customModule="SkyRadar" customModuleProvider="target">
@@ -1094,8 +1132,9 @@
                                                 <subviews>
                                                     <stackView id="SKY-00-707" translatesAutoresizingMaskIntoConstraints="NO" axis="vertical" spacing="5">
                                                         <subviews>
-                                                            <label id="SKY-00-712" translatesAutoresizingMaskIntoConstraints="NO" text="Aircraft by Country" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                            <label id="SKY-00-712" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="Aircraft by Country" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                 <color key="textColor" red="0.9450980392156862" green="0.9607843137254902" blue="0.9764705882352941" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                 <fontDescription key="fontDescription" type="system" pointSize="14" weight="semibold" />
                                                             </label>
                                                             <view id="SKY-00-713" translatesAutoresizingMaskIntoConstraints="NO" customClass="StatisticsChartView" customModule="SkyRadar" customModuleProvider="target">
@@ -1123,56 +1162,65 @@
                                                 <subviews>
                                                     <stackView id="SKY-00-716" translatesAutoresizingMaskIntoConstraints="NO" axis="vertical" spacing="6">
                                                         <subviews>
-                                                            <label id="SKY-00-721" translatesAutoresizingMaskIntoConstraints="NO" text="Flight activity" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                            <label id="SKY-00-721" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="Flight activity" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                 <color key="textColor" red="0.9450980392156862" green="0.9607843137254902" blue="0.9764705882352941" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                 <fontDescription key="fontDescription" type="system" pointSize="14" weight="semibold" />
                                                             </label>
                                                             <stackView id="SKY-00-722" translatesAutoresizingMaskIntoConstraints="NO" spacing="4" distribution="fillEqually">
                                                                 <subviews>
                                                                     <stackView id="SKY-00-723" translatesAutoresizingMaskIntoConstraints="NO" axis="vertical" spacing="3">
                                                                         <subviews>
-                                                                            <label id="SKY-00-724" translatesAutoresizingMaskIntoConstraints="NO" text="Climbing" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                                            <label id="SKY-00-724" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="Climbing" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                                 <color key="textColor" red="0.5725490196078431" green="0.6431372549019608" blue="0.7294117647058823" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                                <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                                 <fontDescription key="fontDescription" type="system" pointSize="10" weight="semibold" />
                                                                             </label>
-                                                                            <label id="SKY-00-725" translatesAutoresizingMaskIntoConstraints="NO" text="N/A" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                                            <label id="SKY-00-725" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="N/A" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                                 <color key="textColor" red="0.9450980392156862" green="0.9607843137254902" blue="0.9764705882352941" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                                <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                                 <fontDescription key="fontDescription" type="system" pointSize="17" weight="semibold" />
                                                                             </label>
                                                                         </subviews>
                                                                     </stackView>
                                                                     <stackView id="SKY-00-726" translatesAutoresizingMaskIntoConstraints="NO" axis="vertical" spacing="3">
                                                                         <subviews>
-                                                                            <label id="SKY-00-727" translatesAutoresizingMaskIntoConstraints="NO" text="Descending" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                                            <label id="SKY-00-727" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="Descending" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                                 <color key="textColor" red="0.5725490196078431" green="0.6431372549019608" blue="0.7294117647058823" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                                <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                                 <fontDescription key="fontDescription" type="system" pointSize="10" weight="semibold" />
                                                                             </label>
-                                                                            <label id="SKY-00-728" translatesAutoresizingMaskIntoConstraints="NO" text="N/A" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                                            <label id="SKY-00-728" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="N/A" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                                 <color key="textColor" red="0.9450980392156862" green="0.9607843137254902" blue="0.9764705882352941" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                                <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                                 <fontDescription key="fontDescription" type="system" pointSize="17" weight="semibold" />
                                                                             </label>
                                                                         </subviews>
                                                                     </stackView>
                                                                     <stackView id="SKY-00-729" translatesAutoresizingMaskIntoConstraints="NO" axis="vertical" spacing="3">
                                                                         <subviews>
-                                                                            <label id="SKY-00-730" translatesAutoresizingMaskIntoConstraints="NO" text="Level Flight" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                                            <label id="SKY-00-730" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="Level Flight" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                                 <color key="textColor" red="0.5725490196078431" green="0.6431372549019608" blue="0.7294117647058823" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                                <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                                 <fontDescription key="fontDescription" type="system" pointSize="10" weight="semibold" />
                                                                             </label>
-                                                                            <label id="SKY-00-731" translatesAutoresizingMaskIntoConstraints="NO" text="N/A" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                                            <label id="SKY-00-731" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="N/A" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                                 <color key="textColor" red="0.9450980392156862" green="0.9607843137254902" blue="0.9764705882352941" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                                <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                                 <fontDescription key="fontDescription" type="system" pointSize="17" weight="semibold" />
                                                                             </label>
                                                                         </subviews>
                                                                     </stackView>
                                                                     <stackView id="SKY-00-732" translatesAutoresizingMaskIntoConstraints="NO" axis="vertical" spacing="3">
                                                                         <subviews>
-                                                                            <label id="SKY-00-733" translatesAutoresizingMaskIntoConstraints="NO" text="Unknown" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                                            <label id="SKY-00-733" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="Unknown" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                                 <color key="textColor" red="0.5725490196078431" green="0.6431372549019608" blue="0.7294117647058823" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                                <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                                 <fontDescription key="fontDescription" type="system" pointSize="10" weight="semibold" />
                                                                             </label>
-                                                                            <label id="SKY-00-734" translatesAutoresizingMaskIntoConstraints="NO" text="N/A" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                                            <label id="SKY-00-734" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="N/A" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                                 <color key="textColor" red="0.9450980392156862" green="0.9607843137254902" blue="0.9764705882352941" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                                <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                                 <fontDescription key="fontDescription" type="system" pointSize="17" weight="semibold" />
                                                                             </label>
                                                                         </subviews>
@@ -1267,8 +1315,9 @@
                         <subviews>
                             <stackView id="SKY-00-846" translatesAutoresizingMaskIntoConstraints="NO" axis="vertical" spacing="10">
                                 <subviews>
-                                    <label id="SKY-00-851" translatesAutoresizingMaskIntoConstraints="NO" text="Your personal aircraft collection." numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                    <label id="SKY-00-851" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="Your personal aircraft collection." numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                         <color key="textColor" red="0.5725490196078431" green="0.6431372549019608" blue="0.7294117647058823" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                        <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                         <fontDescription key="fontDescription" type="system" pointSize="13" />
                                     </label>
                                     <textField id="SKY-00-852" translatesAutoresizingMaskIntoConstraints="NO" borderStyle="roundedRect" placeholder="Search saved aircraft" clearButtonMode="whileEditing" returnKeyType="search">
@@ -1289,8 +1338,9 @@
                                     </textField>
                                     <stackView id="SKY-00-855" translatesAutoresizingMaskIntoConstraints="NO" spacing="8" alignment="center">
                                         <subviews>
-                                            <label id="SKY-00-856" translatesAutoresizingMaskIntoConstraints="NO" text="0 saved aircraft" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75" horizontalHuggingPriority="240">
+                                            <label id="SKY-00-856" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="0 saved aircraft" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75" horizontalHuggingPriority="240">
                                                 <color key="textColor" red="0.5725490196078431" green="0.6431372549019608" blue="0.7294117647058823" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                 <fontDescription key="fontDescription" type="system" pointSize="12" />
                                             </label>
                                             <button id="SKY-00-857" translatesAutoresizingMaskIntoConstraints="NO" buttonType="system">
@@ -1330,12 +1380,14 @@
                                                                                 </imageView>
                                                                                 <stackView id="SKY-00-877" translatesAutoresizingMaskIntoConstraints="NO" axis="vertical" spacing="2">
                                                                                     <subviews>
-                                                                                        <label id="SKY-00-878" translatesAutoresizingMaskIntoConstraints="NO" text="SKY214" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                                                        <label id="SKY-00-878" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="SKY214" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                                             <color key="textColor" red="0.9450980392156862" green="0.9607843137254902" blue="0.9764705882352941" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                                            <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                                             <fontDescription key="fontDescription" type="system" pointSize="16" weight="semibold" />
                                                                                         </label>
-                                                                                        <label id="SKY-00-879" translatesAutoresizingMaskIntoConstraints="NO" text="D00001 · Switzerland" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                                                        <label id="SKY-00-879" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="D00001 · Switzerland" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                                             <color key="textColor" red="0.5725490196078431" green="0.6431372549019608" blue="0.7294117647058823" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                                            <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                                             <fontDescription key="fontDescription" type="system" pointSize="12" />
                                                                                         </label>
                                                                                     </subviews>
@@ -1353,29 +1405,33 @@
                                                                             <subviews>
                                                                                 <stackView id="SKY-00-884" translatesAutoresizingMaskIntoConstraints="NO" axis="vertical" spacing="3">
                                                                                     <subviews>
-                                                                                        <label id="SKY-00-885" translatesAutoresizingMaskIntoConstraints="NO" text="ALTITUDE" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                                                        <label id="SKY-00-885" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="ALTITUDE" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                                             <color key="textColor" red="0.5725490196078431" green="0.6431372549019608" blue="0.7294117647058823" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                                            <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                                             <fontDescription key="fontDescription" type="system" pointSize="10" weight="semibold" />
                                                                                         </label>
-                                                                                        <label id="SKY-00-886" translatesAutoresizingMaskIntoConstraints="NO" text="N/A" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                                                        <label id="SKY-00-886" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="N/A" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                                             <color key="textColor" red="0.9450980392156862" green="0.9607843137254902" blue="0.9764705882352941" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                                            <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                                             <fontDescription key="fontDescription" type="system" pointSize="17" weight="semibold" />
                                                                                         </label>
                                                                                     </subviews>
                                                                                 </stackView>
                                                                                 <stackView id="SKY-00-887" translatesAutoresizingMaskIntoConstraints="NO" axis="vertical" spacing="3">
                                                                                     <subviews>
-                                                                                        <label id="SKY-00-888" translatesAutoresizingMaskIntoConstraints="NO" text="SPEED" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                                                        <label id="SKY-00-888" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="SPEED" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                                             <color key="textColor" red="0.5725490196078431" green="0.6431372549019608" blue="0.7294117647058823" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                                            <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                                             <fontDescription key="fontDescription" type="system" pointSize="10" weight="semibold" />
                                                                                         </label>
-                                                                                        <label id="SKY-00-889" translatesAutoresizingMaskIntoConstraints="NO" text="N/A" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                                                        <label id="SKY-00-889" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="N/A" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                                             <color key="textColor" red="0.9450980392156862" green="0.9607843137254902" blue="0.9764705882352941" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                                            <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                                             <fontDescription key="fontDescription" type="system" pointSize="17" weight="semibold" />
                                                                                         </label>
                                                                                     </subviews>
                                                                                 </stackView>
-                                                                                <label id="SKY-00-890" translatesAutoresizingMaskIntoConstraints="NO" text="Airborne" numberOfLines="1" textAlignment="center" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75" clipsSubviews="YES">
+                                                                                <label id="SKY-00-890" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="Airborne" numberOfLines="1" textAlignment="center" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75" clipsSubviews="YES">
                                                                                     <color key="textColor" red="0.4" green="0.8274509803921568" blue="0.6745098039215687" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
                                                                                     <color key="backgroundColor" red="0.11372549019607843" green="0.16862745098039217" blue="0.23921568627450981" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
                                                                                     <constraints>
@@ -1390,8 +1446,9 @@
                                                                                 </label>
                                                                             </subviews>
                                                                         </stackView>
-                                                                        <label id="SKY-00-892" translatesAutoresizingMaskIntoConstraints="NO" text="Last seen" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                                        <label id="SKY-00-892" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="Last seen" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                             <color key="textColor" red="0.5725490196078431" green="0.6431372549019608" blue="0.7294117647058823" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                            <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                             <constraints>
                                                                                 <constraint id="SKY-00-893" firstAttribute="height" constant="13" priority="999" />
                                                                             </constraints>
@@ -1435,8 +1492,9 @@
                                             </tableViewCell>
                                         </prototypes>
                                     </tableView>
-                                    <label id="SKY-00-902" translatesAutoresizingMaskIntoConstraints="NO" text="Bookmark an aircraft from its details to save it here." numberOfLines="0" textAlignment="natural" lineBreakMode="wordWrap" adjustsFontSizeToFit="NO">
+                                    <label id="SKY-00-902" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="Bookmark an aircraft from its details to save it here." numberOfLines="0" textAlignment="natural" lineBreakMode="wordWrap" adjustsFontSizeToFit="NO">
                                         <color key="textColor" red="0.5725490196078431" green="0.6431372549019608" blue="0.7294117647058823" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                        <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                         <fontDescription key="fontDescription" type="system" pointSize="14" />
                                     </label>
                                 </subviews>
@@ -1506,22 +1564,26 @@
                                             </view>
                                             <stackView id="SKY-00-093" translatesAutoresizingMaskIntoConstraints="NO" spacing="8" alignment="center">
                                                 <subviews>
-                                                    <label id="SKY-00-094" translatesAutoresizingMaskIntoConstraints="NO" text="SKY214" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75" horizontalHuggingPriority="246">
+                                                    <label id="SKY-00-094" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="SKY214" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75" horizontalHuggingPriority="246">
                                                         <color key="textColor" red="0.9450980392156862" green="0.9607843137254902" blue="0.9764705882352941" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                        <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                         <fontDescription key="fontDescription" type="system" pointSize="29" weight="bold" />
                                                     </label>
-                                                    <label id="SKY-00-095" translatesAutoresizingMaskIntoConstraints="NO" text="Airborne" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                    <label id="SKY-00-095" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="Airborne" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                         <color key="textColor" red="0.4" green="0.8274509803921568" blue="0.6745098039215687" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                        <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                         <fontDescription key="fontDescription" type="system" pointSize="13" weight="semibold" />
                                                     </label>
                                                 </subviews>
                                             </stackView>
-                                            <label id="SKY-00-096" translatesAutoresizingMaskIntoConstraints="NO" text="ICAO24 · Switzerland" numberOfLines="0" textAlignment="natural" lineBreakMode="wordWrap" adjustsFontSizeToFit="NO">
+                                            <label id="SKY-00-096" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="ICAO24 · Switzerland" numberOfLines="0" textAlignment="natural" lineBreakMode="wordWrap" adjustsFontSizeToFit="NO">
                                                 <color key="textColor" red="0.5725490196078431" green="0.6431372549019608" blue="0.7294117647058823" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                 <fontDescription key="fontDescription" type="system" pointSize="13" />
                                             </label>
-                                            <label id="SKY-00-097" translatesAutoresizingMaskIntoConstraints="NO" text="Last contact" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                            <label id="SKY-00-097" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="Last contact" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                 <color key="textColor" red="0.5725490196078431" green="0.6431372549019608" blue="0.7294117647058823" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                 <fontDescription key="fontDescription" type="system" pointSize="12" />
                                             </label>
                                             <view id="SKY-00-098" translatesAutoresizingMaskIntoConstraints="NO" clipsSubviews="YES">
@@ -1532,24 +1594,28 @@
                                                                 <subviews>
                                                                     <stackView id="SKY-00-105" translatesAutoresizingMaskIntoConstraints="NO" axis="vertical" spacing="3">
                                                                         <subviews>
-                                                                            <label id="SKY-00-106" translatesAutoresizingMaskIntoConstraints="NO" text="GROUND SPEED" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                                            <label id="SKY-00-106" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="GROUND SPEED" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                                 <color key="textColor" red="0.5725490196078431" green="0.6431372549019608" blue="0.7294117647058823" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                                <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                                 <fontDescription key="fontDescription" type="system" pointSize="10" weight="semibold" />
                                                                             </label>
-                                                                            <label id="SKY-00-107" translatesAutoresizingMaskIntoConstraints="NO" text="N/A" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                                            <label id="SKY-00-107" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="N/A" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                                 <color key="textColor" red="0.9450980392156862" green="0.9607843137254902" blue="0.9764705882352941" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                                <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                                 <fontDescription key="fontDescription" type="system" pointSize="17" weight="semibold" />
                                                                             </label>
                                                                         </subviews>
                                                                     </stackView>
                                                                     <stackView id="SKY-00-108" translatesAutoresizingMaskIntoConstraints="NO" axis="vertical" spacing="3">
                                                                         <subviews>
-                                                                            <label id="SKY-00-109" translatesAutoresizingMaskIntoConstraints="NO" text="BAROMETRIC ALTITUDE" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                                            <label id="SKY-00-109" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="BAROMETRIC ALTITUDE" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                                 <color key="textColor" red="0.5725490196078431" green="0.6431372549019608" blue="0.7294117647058823" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                                <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                                 <fontDescription key="fontDescription" type="system" pointSize="10" weight="semibold" />
                                                                             </label>
-                                                                            <label id="SKY-00-110" translatesAutoresizingMaskIntoConstraints="NO" text="N/A" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                                            <label id="SKY-00-110" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="N/A" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                                 <color key="textColor" red="0.9450980392156862" green="0.9607843137254902" blue="0.9764705882352941" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                                <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                                 <fontDescription key="fontDescription" type="system" pointSize="17" weight="semibold" />
                                                                             </label>
                                                                         </subviews>
@@ -1560,24 +1626,28 @@
                                                                 <subviews>
                                                                     <stackView id="SKY-00-112" translatesAutoresizingMaskIntoConstraints="NO" axis="vertical" spacing="3">
                                                                         <subviews>
-                                                                            <label id="SKY-00-113" translatesAutoresizingMaskIntoConstraints="NO" text="GEOMETRIC ALTITUDE" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                                            <label id="SKY-00-113" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="GEOMETRIC ALTITUDE" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                                 <color key="textColor" red="0.5725490196078431" green="0.6431372549019608" blue="0.7294117647058823" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                                <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                                 <fontDescription key="fontDescription" type="system" pointSize="10" weight="semibold" />
                                                                             </label>
-                                                                            <label id="SKY-00-114" translatesAutoresizingMaskIntoConstraints="NO" text="N/A" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                                            <label id="SKY-00-114" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="N/A" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                                 <color key="textColor" red="0.9450980392156862" green="0.9607843137254902" blue="0.9764705882352941" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                                <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                                 <fontDescription key="fontDescription" type="system" pointSize="17" weight="semibold" />
                                                                             </label>
                                                                         </subviews>
                                                                     </stackView>
                                                                     <stackView id="SKY-00-115" translatesAutoresizingMaskIntoConstraints="NO" axis="vertical" spacing="3">
                                                                         <subviews>
-                                                                            <label id="SKY-00-116" translatesAutoresizingMaskIntoConstraints="NO" text="VERTICAL RATE" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                                            <label id="SKY-00-116" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="VERTICAL RATE" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                                 <color key="textColor" red="0.5725490196078431" green="0.6431372549019608" blue="0.7294117647058823" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                                <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                                 <fontDescription key="fontDescription" type="system" pointSize="10" weight="semibold" />
                                                                             </label>
-                                                                            <label id="SKY-00-117" translatesAutoresizingMaskIntoConstraints="NO" text="N/A" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                                            <label id="SKY-00-117" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="N/A" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                                 <color key="textColor" red="0.9450980392156862" green="0.9607843137254902" blue="0.9764705882352941" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                                <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                                 <fontDescription key="fontDescription" type="system" pointSize="17" weight="semibold" />
                                                                             </label>
                                                                         </subviews>
@@ -1608,24 +1678,28 @@
                                                                 <subviews>
                                                                     <stackView id="SKY-00-125" translatesAutoresizingMaskIntoConstraints="NO" axis="vertical" spacing="3">
                                                                         <subviews>
-                                                                            <label id="SKY-00-126" translatesAutoresizingMaskIntoConstraints="NO" text="HEADING" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                                            <label id="SKY-00-126" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="HEADING" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                                 <color key="textColor" red="0.5725490196078431" green="0.6431372549019608" blue="0.7294117647058823" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                                <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                                 <fontDescription key="fontDescription" type="system" pointSize="10" weight="semibold" />
                                                                             </label>
-                                                                            <label id="SKY-00-127" translatesAutoresizingMaskIntoConstraints="NO" text="N/A" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                                            <label id="SKY-00-127" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="N/A" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                                 <color key="textColor" red="0.9450980392156862" green="0.9607843137254902" blue="0.9764705882352941" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                                <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                                 <fontDescription key="fontDescription" type="system" pointSize="17" weight="semibold" />
                                                                             </label>
                                                                         </subviews>
                                                                     </stackView>
                                                                     <stackView id="SKY-00-128" translatesAutoresizingMaskIntoConstraints="NO" axis="vertical" spacing="3">
                                                                         <subviews>
-                                                                            <label id="SKY-00-129" translatesAutoresizingMaskIntoConstraints="NO" text="FLIGHT STATUS" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                                            <label id="SKY-00-129" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="FLIGHT STATUS" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                                 <color key="textColor" red="0.5725490196078431" green="0.6431372549019608" blue="0.7294117647058823" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                                <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                                 <fontDescription key="fontDescription" type="system" pointSize="10" weight="semibold" />
                                                                             </label>
-                                                                            <label id="SKY-00-130" translatesAutoresizingMaskIntoConstraints="NO" text="N/A" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                                            <label id="SKY-00-130" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="N/A" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                                 <color key="textColor" red="0.9450980392156862" green="0.9607843137254902" blue="0.9764705882352941" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                                <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                                 <fontDescription key="fontDescription" type="system" pointSize="17" weight="semibold" />
                                                                             </label>
                                                                         </subviews>
@@ -1656,24 +1730,28 @@
                                                                 <subviews>
                                                                     <stackView id="SKY-00-138" translatesAutoresizingMaskIntoConstraints="NO" axis="vertical" spacing="3">
                                                                         <subviews>
-                                                                            <label id="SKY-00-139" translatesAutoresizingMaskIntoConstraints="NO" text="LATITUDE" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                                            <label id="SKY-00-139" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="LATITUDE" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                                 <color key="textColor" red="0.5725490196078431" green="0.6431372549019608" blue="0.7294117647058823" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                                <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                                 <fontDescription key="fontDescription" type="system" pointSize="10" weight="semibold" />
                                                                             </label>
-                                                                            <label id="SKY-00-140" translatesAutoresizingMaskIntoConstraints="NO" text="N/A" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                                            <label id="SKY-00-140" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="N/A" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                                 <color key="textColor" red="0.9450980392156862" green="0.9607843137254902" blue="0.9764705882352941" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                                <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                                 <fontDescription key="fontDescription" type="system" pointSize="17" weight="semibold" />
                                                                             </label>
                                                                         </subviews>
                                                                     </stackView>
                                                                     <stackView id="SKY-00-141" translatesAutoresizingMaskIntoConstraints="NO" axis="vertical" spacing="3">
                                                                         <subviews>
-                                                                            <label id="SKY-00-142" translatesAutoresizingMaskIntoConstraints="NO" text="LONGITUDE" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                                            <label id="SKY-00-142" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="LONGITUDE" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                                 <color key="textColor" red="0.5725490196078431" green="0.6431372549019608" blue="0.7294117647058823" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                                <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                                 <fontDescription key="fontDescription" type="system" pointSize="10" weight="semibold" />
                                                                             </label>
-                                                                            <label id="SKY-00-143" translatesAutoresizingMaskIntoConstraints="NO" text="N/A" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                                            <label id="SKY-00-143" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="N/A" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                                 <color key="textColor" red="0.9450980392156862" green="0.9607843137254902" blue="0.9764705882352941" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                                <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                                 <fontDescription key="fontDescription" type="system" pointSize="17" weight="semibold" />
                                                                             </label>
                                                                         </subviews>
@@ -1703,8 +1781,9 @@
                                                                     </userDefinedRuntimeAttribute>
                                                                 </userDefinedRuntimeAttributes>
                                                             </view>
-                                                            <label id="SKY-00-156" translatesAutoresizingMaskIntoConstraints="NO" text="Location unavailable" numberOfLines="1" textAlignment="center" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                            <label id="SKY-00-156" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="Location unavailable" numberOfLines="1" textAlignment="center" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                 <color key="textColor" red="0.5725490196078431" green="0.6431372549019608" blue="0.7294117647058823" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                 <fontDescription key="fontDescription" type="system" pointSize="12" />
                                                             </label>
                                                         </subviews>
@@ -1818,8 +1897,9 @@
                                             <action id="SKY-00-194" selector="submitQuery:" destination="SKY-00-178" eventType="editingDidEndOnExit" />
                                         </connections>
                                     </textField>
-                                    <label id="SKY-00-195" translatesAutoresizingMaskIntoConstraints="NO" text="Search within the loaded snapshot" numberOfLines="0" textAlignment="natural" lineBreakMode="wordWrap" adjustsFontSizeToFit="NO">
+                                    <label id="SKY-00-195" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="Search within the loaded snapshot" numberOfLines="0" textAlignment="natural" lineBreakMode="wordWrap" adjustsFontSizeToFit="NO">
                                         <color key="textColor" red="0.5725490196078431" green="0.6431372549019608" blue="0.7294117647058823" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                        <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                         <fontDescription key="fontDescription" type="system" pointSize="12" />
                                     </label>
                                     <view id="SKY-00-196" translatesAutoresizingMaskIntoConstraints="NO" clipsSubviews="YES">
@@ -1828,8 +1908,9 @@
                                                 <subviews>
                                                     <stackView id="SKY-00-202" translatesAutoresizingMaskIntoConstraints="NO" spacing="8" alignment="center">
                                                         <subviews>
-                                                            <label id="SKY-00-203" translatesAutoresizingMaskIntoConstraints="NO" text="Recent searches" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75" horizontalHuggingPriority="245">
+                                                            <label id="SKY-00-203" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="Recent searches" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75" horizontalHuggingPriority="245">
                                                                 <color key="textColor" red="0.9450980392156862" green="0.9607843137254902" blue="0.9764705882352941" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                 <fontDescription key="fontDescription" type="system" pointSize="15" weight="semibold" />
                                                             </label>
                                                             <button id="SKY-00-204" translatesAutoresizingMaskIntoConstraints="NO" buttonType="system">
@@ -2038,12 +2119,14 @@
                                     </view>
                                     <stackView id="SKY-00-255" translatesAutoresizingMaskIntoConstraints="NO" spacing="8" alignment="center">
                                         <subviews>
-                                            <label id="SKY-00-256" translatesAutoresizingMaskIntoConstraints="NO" text="Suggested aircraft" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75" horizontalHuggingPriority="249">
+                                            <label id="SKY-00-256" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="Suggested aircraft" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75" horizontalHuggingPriority="249">
                                                 <color key="textColor" red="0.5725490196078431" green="0.6431372549019608" blue="0.7294117647058823" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                 <fontDescription key="fontDescription" type="system" pointSize="12" />
                                             </label>
-                                            <label id="SKY-00-257" translatesAutoresizingMaskIntoConstraints="NO" text="0 results" numberOfLines="1" textAlignment="right" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                            <label id="SKY-00-257" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="0 results" numberOfLines="1" textAlignment="right" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                 <color key="textColor" red="0.5137254901960784" green="0.7490196078431373" blue="1.0" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                 <fontDescription key="fontDescription" type="system" pointSize="12" weight="semibold" />
                                             </label>
                                         </subviews>
@@ -2052,8 +2135,9 @@
                                         <subviews>
                                             <stackView id="SKY-00-259" translatesAutoresizingMaskIntoConstraints="NO" axis="vertical" spacing="8">
                                                 <subviews>
-                                                    <label id="SKY-00-264" translatesAutoresizingMaskIntoConstraints="NO" text="No aircraft match this search." numberOfLines="0" textAlignment="natural" lineBreakMode="wordWrap" adjustsFontSizeToFit="NO">
+                                                    <label id="SKY-00-264" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="No aircraft match this search." numberOfLines="0" textAlignment="natural" lineBreakMode="wordWrap" adjustsFontSizeToFit="NO">
                                                         <color key="textColor" red="0.5725490196078431" green="0.6431372549019608" blue="0.7294117647058823" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                        <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                         <fontDescription key="fontDescription" type="system" pointSize="14" />
                                                     </label>
                                                 </subviews>
@@ -2095,12 +2179,14 @@
                                                                                 </imageView>
                                                                                 <stackView id="SKY-00-282" translatesAutoresizingMaskIntoConstraints="NO" axis="vertical" spacing="2">
                                                                                     <subviews>
-                                                                                        <label id="SKY-00-283" translatesAutoresizingMaskIntoConstraints="NO" text="SKY214" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                                                        <label id="SKY-00-283" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="SKY214" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                                             <color key="textColor" red="0.9450980392156862" green="0.9607843137254902" blue="0.9764705882352941" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                                            <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                                             <fontDescription key="fontDescription" type="system" pointSize="16" weight="semibold" />
                                                                                         </label>
-                                                                                        <label id="SKY-00-284" translatesAutoresizingMaskIntoConstraints="NO" text="D00001 · Switzerland" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                                                        <label id="SKY-00-284" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="D00001 · Switzerland" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                                             <color key="textColor" red="0.5725490196078431" green="0.6431372549019608" blue="0.7294117647058823" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                                            <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                                             <fontDescription key="fontDescription" type="system" pointSize="12" />
                                                                                         </label>
                                                                                     </subviews>
@@ -2118,29 +2204,33 @@
                                                                             <subviews>
                                                                                 <stackView id="SKY-00-289" translatesAutoresizingMaskIntoConstraints="NO" axis="vertical" spacing="3">
                                                                                     <subviews>
-                                                                                        <label id="SKY-00-290" translatesAutoresizingMaskIntoConstraints="NO" text="ALTITUDE" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                                                        <label id="SKY-00-290" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="ALTITUDE" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                                             <color key="textColor" red="0.5725490196078431" green="0.6431372549019608" blue="0.7294117647058823" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                                            <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                                             <fontDescription key="fontDescription" type="system" pointSize="10" weight="semibold" />
                                                                                         </label>
-                                                                                        <label id="SKY-00-291" translatesAutoresizingMaskIntoConstraints="NO" text="N/A" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                                                        <label id="SKY-00-291" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="N/A" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                                             <color key="textColor" red="0.9450980392156862" green="0.9607843137254902" blue="0.9764705882352941" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                                            <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                                             <fontDescription key="fontDescription" type="system" pointSize="17" weight="semibold" />
                                                                                         </label>
                                                                                     </subviews>
                                                                                 </stackView>
                                                                                 <stackView id="SKY-00-292" translatesAutoresizingMaskIntoConstraints="NO" axis="vertical" spacing="3">
                                                                                     <subviews>
-                                                                                        <label id="SKY-00-293" translatesAutoresizingMaskIntoConstraints="NO" text="SPEED" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                                                        <label id="SKY-00-293" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="SPEED" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                                             <color key="textColor" red="0.5725490196078431" green="0.6431372549019608" blue="0.7294117647058823" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                                            <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                                             <fontDescription key="fontDescription" type="system" pointSize="10" weight="semibold" />
                                                                                         </label>
-                                                                                        <label id="SKY-00-294" translatesAutoresizingMaskIntoConstraints="NO" text="N/A" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                                                        <label id="SKY-00-294" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="N/A" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                                             <color key="textColor" red="0.9450980392156862" green="0.9607843137254902" blue="0.9764705882352941" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                                            <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                                             <fontDescription key="fontDescription" type="system" pointSize="17" weight="semibold" />
                                                                                         </label>
                                                                                     </subviews>
                                                                                 </stackView>
-                                                                                <label id="SKY-00-295" translatesAutoresizingMaskIntoConstraints="NO" text="Airborne" numberOfLines="1" textAlignment="center" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75" clipsSubviews="YES">
+                                                                                <label id="SKY-00-295" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="Airborne" numberOfLines="1" textAlignment="center" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75" clipsSubviews="YES">
                                                                                     <color key="textColor" red="0.4" green="0.8274509803921568" blue="0.6745098039215687" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
                                                                                     <color key="backgroundColor" red="0.11372549019607843" green="0.16862745098039217" blue="0.23921568627450981" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
                                                                                     <constraints>
@@ -2155,8 +2245,9 @@
                                                                                 </label>
                                                                             </subviews>
                                                                         </stackView>
-                                                                        <label id="SKY-00-297" translatesAutoresizingMaskIntoConstraints="NO" text="Last seen" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                                        <label id="SKY-00-297" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="Last seen" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                             <color key="textColor" red="0.5725490196078431" green="0.6431372549019608" blue="0.7294117647058823" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                            <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                             <constraints>
                                                                                 <constraint id="SKY-00-298" firstAttribute="height" constant="13" priority="999" />
                                                                             </constraints>
@@ -2265,8 +2356,9 @@
                                                             <action id="SKY-00-349" selector="close:" destination="SKY-00-329" eventType="touchUpInside" />
                                                         </connections>
                                                     </button>
-                                                    <label id="SKY-00-350" translatesAutoresizingMaskIntoConstraints="NO" text="Filters" numberOfLines="1" textAlignment="center" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                    <label id="SKY-00-350" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="Filters" numberOfLines="1" textAlignment="center" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                         <color key="textColor" red="0.9450980392156862" green="0.9607843137254902" blue="0.9764705882352941" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                        <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                         <fontDescription key="fontDescription" type="system" pointSize="20" weight="bold" />
                                                     </label>
                                                     <button id="SKY-00-351" translatesAutoresizingMaskIntoConstraints="NO" buttonType="system">
@@ -2283,8 +2375,9 @@
                                                     </button>
                                                 </subviews>
                                             </stackView>
-                                            <label id="SKY-00-354" translatesAutoresizingMaskIntoConstraints="NO" text="REGION" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                            <label id="SKY-00-354" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="REGION" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                 <color key="textColor" red="0.5725490196078431" green="0.6431372549019608" blue="0.7294117647058823" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                 <fontDescription key="fontDescription" type="system" pointSize="11" weight="semibold" />
                                             </label>
                                             <segmentedControl id="SKY-00-355" translatesAutoresizingMaskIntoConstraints="NO" selectedSegmentIndex="0">
@@ -2315,8 +2408,9 @@
                                                     <action id="SKY-00-360" selector="regionChanged:" destination="SKY-00-329" eventType="valueChanged" />
                                                 </connections>
                                             </segmentedControl>
-                                            <label id="SKY-00-361" translatesAutoresizingMaskIntoConstraints="NO" text="AIRCRAFT STATUS" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                            <label id="SKY-00-361" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="AIRCRAFT STATUS" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                 <color key="textColor" red="0.5725490196078431" green="0.6431372549019608" blue="0.7294117647058823" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                 <fontDescription key="fontDescription" type="system" pointSize="11" weight="semibold" />
                                             </label>
                                             <segmentedControl id="SKY-00-362" translatesAutoresizingMaskIntoConstraints="NO" selectedSegmentIndex="0">
@@ -2335,12 +2429,14 @@
                                             </segmentedControl>
                                             <stackView id="SKY-00-365" translatesAutoresizingMaskIntoConstraints="NO" spacing="8" alignment="center">
                                                 <subviews>
-                                                    <label id="SKY-00-366" translatesAutoresizingMaskIntoConstraints="NO" text="MAXIMUM ALTITUDE" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75" horizontalHuggingPriority="249">
+                                                    <label id="SKY-00-366" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="MAXIMUM ALTITUDE" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75" horizontalHuggingPriority="249">
                                                         <color key="textColor" red="0.5725490196078431" green="0.6431372549019608" blue="0.7294117647058823" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                        <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                         <fontDescription key="fontDescription" type="system" pointSize="12" />
                                                     </label>
-                                                    <label id="SKY-00-367" translatesAutoresizingMaskIntoConstraints="NO" text="Any altitude" numberOfLines="1" textAlignment="right" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                    <label id="SKY-00-367" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="Any altitude" numberOfLines="1" textAlignment="right" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                         <color key="textColor" red="0.5137254901960784" green="0.7490196078431373" blue="1.0" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                        <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                         <fontDescription key="fontDescription" type="system" pointSize="12" weight="semibold" />
                                                     </label>
                                                 </subviews>
@@ -2352,12 +2448,14 @@
                                             </slider>
                                             <stackView id="SKY-00-370" translatesAutoresizingMaskIntoConstraints="NO" spacing="8" alignment="center">
                                                 <subviews>
-                                                    <label id="SKY-00-371" translatesAutoresizingMaskIntoConstraints="NO" text="MAXIMUM SPEED" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75" horizontalHuggingPriority="249">
+                                                    <label id="SKY-00-371" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="MAXIMUM SPEED" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75" horizontalHuggingPriority="249">
                                                         <color key="textColor" red="0.5725490196078431" green="0.6431372549019608" blue="0.7294117647058823" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                        <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                         <fontDescription key="fontDescription" type="system" pointSize="12" />
                                                     </label>
-                                                    <label id="SKY-00-372" translatesAutoresizingMaskIntoConstraints="NO" text="Any speed" numberOfLines="1" textAlignment="right" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                    <label id="SKY-00-372" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="Any speed" numberOfLines="1" textAlignment="right" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                         <color key="textColor" red="0.5137254901960784" green="0.7490196078431373" blue="1.0" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                        <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                         <fontDescription key="fontDescription" type="system" pointSize="12" weight="semibold" />
                                                     </label>
                                                 </subviews>
@@ -2367,8 +2465,9 @@
                                                     <action id="SKY-00-374" selector="optionsChanged:" destination="SKY-00-329" eventType="valueChanged" />
                                                 </connections>
                                             </slider>
-                                            <label id="SKY-00-375" translatesAutoresizingMaskIntoConstraints="NO" text="SORT BY" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                            <label id="SKY-00-375" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="SORT BY" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                 <color key="textColor" red="0.5725490196078431" green="0.6431372549019608" blue="0.7294117647058823" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                 <fontDescription key="fontDescription" type="system" pointSize="11" weight="semibold" />
                                             </label>
                                             <segmentedControl id="SKY-00-376" translatesAutoresizingMaskIntoConstraints="NO" selectedSegmentIndex="0">
@@ -2386,8 +2485,9 @@
                                                     <action id="SKY-00-378" selector="optionsChanged:" destination="SKY-00-329" eventType="valueChanged" />
                                                 </connections>
                                             </segmentedControl>
-                                            <label id="SKY-00-379" translatesAutoresizingMaskIntoConstraints="NO" text="The bounds are applied to the selected region. Measurements marked N/A are excluded when a maximum is set." numberOfLines="0" textAlignment="natural" lineBreakMode="wordWrap" adjustsFontSizeToFit="NO">
+                                            <label id="SKY-00-379" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="The bounds are applied to the selected region. Measurements marked N/A are excluded when a maximum is set." numberOfLines="0" textAlignment="natural" lineBreakMode="wordWrap" adjustsFontSizeToFit="NO">
                                                 <color key="textColor" red="0.5725490196078431" green="0.6431372549019608" blue="0.7294117647058823" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                 <fontDescription key="fontDescription" type="system" pointSize="12" />
                                             </label>
                                             <button id="SKY-00-380" translatesAutoresizingMaskIntoConstraints="NO" buttonType="system">
@@ -2456,16 +2556,18 @@
                                 <subviews>
                                     <stackView id="SKY-00-761" translatesAutoresizingMaskIntoConstraints="NO" axis="vertical" spacing="10">
                                         <subviews>
-                                            <label id="SKY-00-767" translatesAutoresizingMaskIntoConstraints="NO" text="DISPLAY UNITS" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                            <label id="SKY-00-767" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="DISPLAY UNITS" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                 <color key="textColor" red="0.5725490196078431" green="0.6431372549019608" blue="0.7294117647058823" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                 <fontDescription key="fontDescription" type="system" pointSize="11" weight="semibold" />
                                             </label>
                                             <view id="SKY-00-768" translatesAutoresizingMaskIntoConstraints="NO" clipsSubviews="YES">
                                                 <subviews>
                                                     <stackView id="SKY-00-769" translatesAutoresizingMaskIntoConstraints="NO" axis="vertical" spacing="8">
                                                         <subviews>
-                                                            <label id="SKY-00-774" translatesAutoresizingMaskIntoConstraints="NO" text="Speed units" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                            <label id="SKY-00-774" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="Speed units" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                 <color key="textColor" red="0.9450980392156862" green="0.9607843137254902" blue="0.9764705882352941" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                 <fontDescription key="fontDescription" type="system" pointSize="14" />
                                                             </label>
                                                             <segmentedControl id="SKY-00-775" translatesAutoresizingMaskIntoConstraints="NO" selectedSegmentIndex="0">
@@ -2481,8 +2583,9 @@
                                                                     <action id="SKY-00-777" selector="save:" destination="SKY-00-750" eventType="valueChanged" />
                                                                 </connections>
                                                             </segmentedControl>
-                                                            <label id="SKY-00-778" translatesAutoresizingMaskIntoConstraints="NO" text="Altitude units" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                            <label id="SKY-00-778" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="Altitude units" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                 <color key="textColor" red="0.9450980392156862" green="0.9607843137254902" blue="0.9764705882352941" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                 <fontDescription key="fontDescription" type="system" pointSize="14" />
                                                             </label>
                                                             <segmentedControl id="SKY-00-779" translatesAutoresizingMaskIntoConstraints="NO" selectedSegmentIndex="0">
@@ -2514,8 +2617,9 @@
                                                     </userDefinedRuntimeAttribute>
                                                 </userDefinedRuntimeAttributes>
                                             </view>
-                                            <label id="SKY-00-782" translatesAutoresizingMaskIntoConstraints="NO" text="LIVE UPDATES" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                            <label id="SKY-00-782" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="LIVE UPDATES" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                 <color key="textColor" red="0.5725490196078431" green="0.6431372549019608" blue="0.7294117647058823" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                 <fontDescription key="fontDescription" type="system" pointSize="11" weight="semibold" />
                                             </label>
                                             <view id="SKY-00-783" translatesAutoresizingMaskIntoConstraints="NO" clipsSubviews="YES">
@@ -2524,8 +2628,9 @@
                                                         <subviews>
                                                             <stackView id="SKY-00-789" translatesAutoresizingMaskIntoConstraints="NO" spacing="8" alignment="center">
                                                                 <subviews>
-                                                                    <label id="SKY-00-790" translatesAutoresizingMaskIntoConstraints="NO" text="Automatic refresh" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75" horizontalHuggingPriority="246">
+                                                                    <label id="SKY-00-790" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="Automatic refresh" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75" horizontalHuggingPriority="246">
                                                                         <color key="textColor" red="0.9450980392156862" green="0.9607843137254902" blue="0.9764705882352941" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                        <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                         <fontDescription key="fontDescription" type="system" pointSize="14" />
                                                                     </label>
                                                                     <switch id="SKY-00-791" translatesAutoresizingMaskIntoConstraints="NO" on="NO">
@@ -2535,8 +2640,9 @@
                                                                     </switch>
                                                                 </subviews>
                                                             </stackView>
-                                                            <label id="SKY-00-793" translatesAutoresizingMaskIntoConstraints="NO" text="Refresh interval" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                            <label id="SKY-00-793" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="Refresh interval" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                 <color key="textColor" red="0.9450980392156862" green="0.9607843137254902" blue="0.9764705882352941" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                 <fontDescription key="fontDescription" type="system" pointSize="14" />
                                                             </label>
                                                             <segmentedControl id="SKY-00-794" translatesAutoresizingMaskIntoConstraints="NO" selectedSegmentIndex="0">
@@ -2553,8 +2659,9 @@
                                                                     <action id="SKY-00-796" selector="save:" destination="SKY-00-750" eventType="valueChanged" />
                                                                 </connections>
                                                             </segmentedControl>
-                                                            <label id="SKY-00-797" translatesAutoresizingMaskIntoConstraints="NO" text="Updates while the app is active." numberOfLines="0" textAlignment="natural" lineBreakMode="wordWrap" adjustsFontSizeToFit="NO">
+                                                            <label id="SKY-00-797" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="Updates while the app is active." numberOfLines="0" textAlignment="natural" lineBreakMode="wordWrap" adjustsFontSizeToFit="NO">
                                                                 <color key="textColor" red="0.5725490196078431" green="0.6431372549019608" blue="0.7294117647058823" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                 <fontDescription key="fontDescription" type="system" pointSize="12" />
                                                             </label>
                                                         </subviews>
@@ -2573,8 +2680,9 @@
                                                     </userDefinedRuntimeAttribute>
                                                 </userDefinedRuntimeAttributes>
                                             </view>
-                                            <label id="SKY-00-798" translatesAutoresizingMaskIntoConstraints="NO" text="OFFLINE DEFENSE" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                            <label id="SKY-00-798" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="OFFLINE DEFENSE" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                 <color key="textColor" red="0.5725490196078431" green="0.6431372549019608" blue="0.7294117647058823" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                 <fontDescription key="fontDescription" type="system" pointSize="11" weight="semibold" />
                                             </label>
                                             <view id="SKY-00-799" translatesAutoresizingMaskIntoConstraints="NO" clipsSubviews="YES">
@@ -2583,8 +2691,9 @@
                                                         <subviews>
                                                             <stackView id="SKY-00-805" translatesAutoresizingMaskIntoConstraints="NO" spacing="8" alignment="center">
                                                                 <subviews>
-                                                                    <label id="SKY-00-806" translatesAutoresizingMaskIntoConstraints="NO" text="Demo Mode" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75" horizontalHuggingPriority="246">
+                                                                    <label id="SKY-00-806" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="Demo Mode" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75" horizontalHuggingPriority="246">
                                                                         <color key="textColor" red="0.9450980392156862" green="0.9607843137254902" blue="0.9764705882352941" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                        <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                         <fontDescription key="fontDescription" type="system" pointSize="14" />
                                                                     </label>
                                                                     <switch id="SKY-00-807" translatesAutoresizingMaskIntoConstraints="NO" on="NO">
@@ -2594,8 +2703,9 @@
                                                                     </switch>
                                                                 </subviews>
                                                             </stackView>
-                                                            <label id="SKY-00-809" translatesAutoresizingMaskIntoConstraints="NO" text="Uses bundled sample aircraft and an offline coordinate grid." numberOfLines="0" textAlignment="natural" lineBreakMode="wordWrap" adjustsFontSizeToFit="NO">
+                                                            <label id="SKY-00-809" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="Uses bundled sample aircraft and an offline coordinate grid." numberOfLines="0" textAlignment="natural" lineBreakMode="wordWrap" adjustsFontSizeToFit="NO">
                                                                 <color key="textColor" red="0.5725490196078431" green="0.6431372549019608" blue="0.7294117647058823" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                 <fontDescription key="fontDescription" type="system" pointSize="12" />
                                                             </label>
                                                         </subviews>
@@ -2614,8 +2724,9 @@
                                                     </userDefinedRuntimeAttribute>
                                                 </userDefinedRuntimeAttributes>
                                             </view>
-                                            <label id="SKY-00-810" translatesAutoresizingMaskIntoConstraints="NO" text="API USAGE" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                            <label id="SKY-00-810" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="API USAGE" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                 <color key="textColor" red="0.5725490196078431" green="0.6431372549019608" blue="0.7294117647058823" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                 <fontDescription key="fontDescription" type="system" pointSize="11" weight="semibold" />
                                             </label>
                                             <view id="SKY-00-811" translatesAutoresizingMaskIntoConstraints="NO" clipsSubviews="YES">
@@ -2624,12 +2735,14 @@
                                                         <subviews>
                                                             <stackView id="SKY-00-817" translatesAutoresizingMaskIntoConstraints="NO" spacing="8" alignment="center">
                                                                 <subviews>
-                                                                    <label id="SKY-00-818" translatesAutoresizingMaskIntoConstraints="NO" text="Remaining API credits" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75" horizontalHuggingPriority="249">
+                                                                    <label id="SKY-00-818" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="Remaining API credits" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75" horizontalHuggingPriority="249">
                                                                         <color key="textColor" red="0.5725490196078431" green="0.6431372549019608" blue="0.7294117647058823" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                        <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                         <fontDescription key="fontDescription" type="system" pointSize="12" />
                                                                     </label>
-                                                                    <label id="SKY-00-819" translatesAutoresizingMaskIntoConstraints="NO" text="Unavailable" numberOfLines="1" textAlignment="right" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                                    <label id="SKY-00-819" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="Unavailable" numberOfLines="1" textAlignment="right" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                         <color key="textColor" red="0.5137254901960784" green="0.7490196078431373" blue="1.0" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                        <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                         <fontDescription key="fontDescription" type="system" pointSize="12" weight="semibold" />
                                                                     </label>
                                                                 </subviews>
@@ -2650,8 +2763,9 @@
                                                     </userDefinedRuntimeAttribute>
                                                 </userDefinedRuntimeAttributes>
                                             </view>
-                                            <label id="SKY-00-820" translatesAutoresizingMaskIntoConstraints="NO" text="ABOUT" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                            <label id="SKY-00-820" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="ABOUT" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                 <color key="textColor" red="0.5725490196078431" green="0.6431372549019608" blue="0.7294117647058823" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                 <fontDescription key="fontDescription" type="system" pointSize="11" weight="semibold" />
                                             </label>
                                             <view id="SKY-00-821" translatesAutoresizingMaskIntoConstraints="NO" clipsSubviews="YES">
@@ -2660,24 +2774,28 @@
                                                         <subviews>
                                                             <stackView id="SKY-00-827" translatesAutoresizingMaskIntoConstraints="NO" spacing="8" alignment="center">
                                                                 <subviews>
-                                                                    <label id="SKY-00-828" translatesAutoresizingMaskIntoConstraints="NO" text="Data provider" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75" horizontalHuggingPriority="249">
+                                                                    <label id="SKY-00-828" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="Data provider" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75" horizontalHuggingPriority="249">
                                                                         <color key="textColor" red="0.5725490196078431" green="0.6431372549019608" blue="0.7294117647058823" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                        <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                         <fontDescription key="fontDescription" type="system" pointSize="12" />
                                                                     </label>
-                                                                    <label id="SKY-00-829" translatesAutoresizingMaskIntoConstraints="NO" text="OpenSky Network" numberOfLines="1" textAlignment="right" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                                    <label id="SKY-00-829" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="OpenSky Network" numberOfLines="1" textAlignment="right" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                         <color key="textColor" red="0.5137254901960784" green="0.7490196078431373" blue="1.0" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                        <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                         <fontDescription key="fontDescription" type="system" pointSize="12" weight="semibold" />
                                                                     </label>
                                                                 </subviews>
                                                             </stackView>
                                                             <stackView id="SKY-00-830" translatesAutoresizingMaskIntoConstraints="NO" spacing="8" alignment="center">
                                                                 <subviews>
-                                                                    <label id="SKY-00-831" translatesAutoresizingMaskIntoConstraints="NO" text="Application version" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75" horizontalHuggingPriority="249">
+                                                                    <label id="SKY-00-831" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="Application version" numberOfLines="1" textAlignment="natural" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75" horizontalHuggingPriority="249">
                                                                         <color key="textColor" red="0.5725490196078431" green="0.6431372549019608" blue="0.7294117647058823" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                        <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                         <fontDescription key="fontDescription" type="system" pointSize="12" />
                                                                     </label>
-                                                                    <label id="SKY-00-832" translatesAutoresizingMaskIntoConstraints="NO" text="1.0" numberOfLines="1" textAlignment="right" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
+                                                                    <label id="SKY-00-832" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="1.0" numberOfLines="1" textAlignment="right" lineBreakMode="tailTruncation" adjustsFontSizeToFit="YES" minimumScaleFactor="0.75">
                                                                         <color key="textColor" red="0.5137254901960784" green="0.7490196078431373" blue="1.0" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                                        <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                                         <fontDescription key="fontDescription" type="system" pointSize="12" weight="semibold" />
                                                                     </label>
                                                                 </subviews>
@@ -2716,8 +2834,9 @@
                                                     </userDefinedRuntimeAttribute>
                                                 </userDefinedRuntimeAttributes>
                                             </view>
-                                            <label id="SKY-00-836" translatesAutoresizingMaskIntoConstraints="NO" text="Flight data may be delayed or incomplete. Not intended for navigation." numberOfLines="0" textAlignment="natural" lineBreakMode="wordWrap" adjustsFontSizeToFit="NO">
+                                            <label id="SKY-00-836" translatesAutoresizingMaskIntoConstraints="NO" opaque="NO" text="Flight data may be delayed or incomplete. Not intended for navigation." numberOfLines="0" textAlignment="natural" lineBreakMode="wordWrap" adjustsFontSizeToFit="NO">
                                                 <color key="textColor" red="0.5725490196078431" green="0.6431372549019608" blue="0.7294117647058823" alpha="1" colorSpace="custom" customColorSpace="sRGB" />
+                                                <color key="backgroundColor" red="0.050980392156862744" green="0.08235294117647059" blue="0.13333333333333333" alpha="0" colorSpace="custom" customColorSpace="sRGB" />
                                                 <fontDescription key="fontDescription" type="system" pointSize="12" />
                                             </label>
                                         </subviews>

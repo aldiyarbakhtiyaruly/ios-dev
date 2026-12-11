@@ -105,13 +105,11 @@ final class AircraftStore {
         #if DEBUG
         if isDemo, let previewState {
             self.previewState = nil
-            isPreviewingState = true
             switch previewState {
-            case "-SkyRadarPreviewConnection": state = .failed(.connection)
-            case "-SkyRadarPreviewRateLimit": state = .failed(.rateLimited(retryAt: nil, remaining: nil))
-            default: state = .loading
+            case "-SkyRadarPreviewConnection": preview(.failed(.connection))
+            case "-SkyRadarPreviewRateLimit": preview(.failed(.rateLimited(retryAt: nil, remaining: nil)))
+            default: preview(.loading)
             }
-            publish()
             return
         }
         isPreviewingState = false
@@ -170,6 +168,16 @@ final class AircraftStore {
         }
         publish()
     }
+
+    #if DEBUG
+    func preview(_ state: ScreenState) {
+        guard settings.demoMode else { return }
+        isPreviewingState = true
+        snapshot = nil
+        self.state = state
+        publish()
+    }
+    #endif
 
     func showCache() {
         guard let cached else { return }

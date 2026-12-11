@@ -11,18 +11,21 @@ XCTest covers the OpenSky state vector, nullable and empty data, conversions, se
 
 ## Recorded verification
 
-- Xcode 27.0 (27A266a) was installed. The Swift compiler and iOS SDK were used to compile and link the application code with Swift Collections. Both storyboard documents and the app icon compiled separately. An unsigned generic iOS build succeeded in a temporary project copy linked against the prebuilt Swift Collections 1.4.1 objects. Swift compiler warnings were treated as errors. Xcode emitted an App Intents metadata notice because the app has no App Intents target.
-- All 11 XCTest cases passed in a temporary macOS SwiftPM harness using the same model/service sources, fixture, and resolved Swift Collections version.
-- A direct anonymous Switzerland request to `/api/states/all` returned HTTP 200 with 99 vectors and `X-Rate-Limit-Remaining: 399` on December 11, 2026. This was one observed header value at the time of the request.
-- `xcodebuild build` and `xcodebuild test` hit a nested SwiftPM sandbox error. An iPhone 18 Pro simulator booted in Device Hub, but the command-line CoreSimulator connection still failed, so the app could not be installed or launched from this session. Runtime Auto Layout, interactive navigation, and screenshots remain unverified.
+- Xcode 27.0 (27A266a). The original project resolved Swift Collections 1.4.1 and produced `Package.resolved`. In this shell, the Xcode resolver then failed to start its nested manifest sandbox.
+- An unsigned generic iOS Release build and a generic iOS Simulator `build-for-testing` succeeded in temporary project copies linked to the corresponding prebuilt Swift Collections 1.4.1 objects. The project retains its regular SPM dependency. Swift compiler warnings were treated as errors. The Xcode metadata step reported that there were no App Intents to extract.
+- Both storyboards compiled with no Interface Builder document warnings. The static connection check resolved 128 outlets, 50 actions, and 18 segues in Main.storyboard.
+- All 11 XCTest cases passed in a temporary macOS SwiftPM harness with the same model and service sources, fixture, and pinned Swift Collections version. The iOS test bundle compiled. Command-line CoreSimulator could not connect to the booted device for test execution.
+- A direct anonymous Switzerland request returned HTTP 200 with 99 state vectors and 399 remaining credits on December 11, 2026. The installed app also loaded live aircraft on iPhone 18 Pro and iPhone 17. Credit values varied with each request. See the [OpenSky REST API](https://openskynetwork.github.io/opensky-api/rest.html).
+- Device Hub verified the live Radar, the list on both iPhones, and the main demo flows on iPhone 18 Pro. Applying Airborne through the filter sheet changed the demo list from 10 to 7 aircraft. The SKY214 bookmark and Demo Mode survived reinstall and relaunch. Missing data disabled View on Map. The connection and rate-limit previews used the actual previously downloaded cache.
+- The launch screen screenshot was captured by rendering the final LaunchScreen storyboard in the on-device Debug preview. An earlier cold-launch recording showed a black system transition with the prior SF Symbols artwork. Automatic cold-launch display of the updated artwork remains unconfirmed. Loading, connection failure and rate-limit screenshots also used Debug previews. Layout and navigation were inspected visually. A complete runtime console audit and the extreme phone-size sweep remain pending.
 
 ## Screenshot checklist
 
-Capture real simulator frames after the app can run. Use Switzerland in Demo Mode for the normal offline cases. Settings can be reached from the Saved tab.
+The simulator captures in [screenshots](screenshots) use Switzerland in Demo Mode for the normal offline cases. Settings can be reached from the Saved tab.
 
 | File | Screen and setup |
 |---|---|
-| `01-launch.png` | Cold launch. Capture from a simulator screen recording if the launch frame passes quickly. |
+| `01-launch.png` | Use Preview Launch Screen from About SkyRadar in Debug Demo Mode. Tap the preview to return. |
 | `02-radar.png` | Radar. Select SKY214. |
 | `03-aircraft.png` | Aircraft. Keep All selected. |
 | `04-details.png` | SKY214 Details. |
@@ -37,13 +40,13 @@ Capture real simulator frames after the app can run. Use Switzerland in Demo Mod
 | `13-rate-limit.png` | Aircraft with actual HTTP 429 or Debug rate-limit preview. |
 | `14-missing.png` | Search for D0000C and open its detail screen. |
 
-Debug previews run with `-SkyRadarDemo` and one launch argument:
+With Demo Mode enabled in a Debug build, open **Saved → Settings → About SkyRadar** and choose a preview. Alternatively, run with `-SkyRadarDemo` and one launch argument:
 
 - `-SkyRadarPreviewLoading`
 - `-SkyRadarPreviewConnection`
 - `-SkyRadarPreviewRateLimit`
 
-Open Aircraft after launch. The section identifies the demo preview. The next refresh loads regular sample data without sending a network request. A previously downloaded real snapshot is required to show a real cache action.
+Launch arguments are displayed when you open Aircraft. The section identifies the demo preview. The next refresh loads regular sample data without sending a network request. A previously downloaded real snapshot is required to show a real cache action.
 
 ## Runtime checks
 

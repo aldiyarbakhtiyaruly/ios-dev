@@ -21,7 +21,7 @@ SkyRadar is a native UIKit app for browsing aircraft reported by OpenSky Network
 3. Pick an iPhone simulator and press **⌘R**. For a signed device run, select your development team in Signing & Capabilities.
 4. Run XCTest with **⌘U**. See the [verification and screenshot checklist](docs/testing.md).
 
-Live mode uses the supported anonymous OpenSky endpoint. Its credits and availability depend on OpenSky. The aircraft registration country is inferred from its ICAO address. Data may be delayed or incomplete and is for educational use.
+Live mode uses the supported anonymous OpenSky endpoint. OpenSky also documents OAuth2 client credentials for authenticated access. SkyRadar uses the anonymous allowance and reads credits from the response headers. The aircraft registration country is inferred from its ICAO address. Data may be delayed or incomplete and is for educational use.
 
 ## Offline defense
 
@@ -38,4 +38,20 @@ The app uses MVC. Storyboards define layouts, navigation, outlets, and actions. 
 
 ## Screenshots
 
-Simulator screenshots are pending. CoreSimulator was unreachable from the implementation session. The [capture checklist](docs/testing.md#screenshot-checklist) identifies the real screen and input for each image.
+Captured on the iPhone 18 Pro simulator. The launch image renders the actual launch storyboard in a Debug preview. The loading and error images also use labeled Debug previews.
+
+| Launch | Radar | Aircraft | Details |
+| --- | --- | --- | --- |
+| <a href="docs/screenshots/01-launch.png"><img src="docs/screenshots/01-launch.png" alt="Launch" width="180"></a> | <a href="docs/screenshots/02-radar.png"><img src="docs/screenshots/02-radar.png" alt="Radar" width="180"></a> | <a href="docs/screenshots/03-aircraft.png"><img src="docs/screenshots/03-aircraft.png" alt="Aircraft" width="180"></a> | <a href="docs/screenshots/04-details.png"><img src="docs/screenshots/04-details.png" alt="Details" width="180"></a> |
+
+| Search | Filters | Statistics | Saved |
+| --- | --- | --- | --- |
+| <a href="docs/screenshots/05-search.png"><img src="docs/screenshots/05-search.png" alt="Search" width="180"></a> | <a href="docs/screenshots/06-filters.png"><img src="docs/screenshots/06-filters.png" alt="Filters" width="180"></a> | <a href="docs/screenshots/07-statistics.png"><img src="docs/screenshots/07-statistics.png" alt="Statistics" width="180"></a> | <a href="docs/screenshots/08-saved.png"><img src="docs/screenshots/08-saved.png" alt="Saved" width="180"></a> |
+
+| Settings | Loading | Empty | Connection Error |
+| --- | --- | --- | --- |
+| <a href="docs/screenshots/09-settings.png"><img src="docs/screenshots/09-settings.png" alt="Settings" width="180"></a> | <a href="docs/screenshots/10-loading.png"><img src="docs/screenshots/10-loading.png" alt="Loading" width="180"></a> | <a href="docs/screenshots/11-empty.png"><img src="docs/screenshots/11-empty.png" alt="Empty" width="180"></a> | <a href="docs/screenshots/12-network.png"><img src="docs/screenshots/12-network.png" alt="Connection Error" width="180"></a> |
+
+| Rate Limit | Missing Data |
+| --- | --- |
+| <a href="docs/screenshots/13-rate-limit.png"><img src="docs/screenshots/13-rate-limit.png" alt="Rate Limit" width="180"></a> | <a href="docs/screenshots/14-missing.png"><img src="docs/screenshots/14-missing.png" alt="Missing Data" width="180"></a> |

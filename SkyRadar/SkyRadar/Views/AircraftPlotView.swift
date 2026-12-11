@@ -20,12 +20,13 @@ final class AircraftPlotView: UIView {
         accessibilityLabel = "Offline aircraft coordinate grid"
     }
 
-    func configure(aircraft: [Aircraft], region: AircraftRegion, selected: Aircraft?, source: DataSource) {
+    func configure(aircraft: [Aircraft], region: AircraftRegion, selected: Aircraft?, source: DataSource?) {
         if self.region != region { zoom = 1; offset = .zero }
         self.aircraft = aircraft
         self.region = region
         self.selected = selected
-        note = "\(source.rawValue.uppercased()) · OFFLINE COORDINATE GRID"
+        note = source.map { $0.rawValue.uppercased() + " · " } ?? ""
+        note += "OFFLINE COORDINATE GRID"
         setNeedsDisplay()
     }
 

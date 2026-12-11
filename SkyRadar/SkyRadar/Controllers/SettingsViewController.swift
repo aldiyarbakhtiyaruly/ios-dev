@@ -44,7 +44,44 @@ final class SettingsViewController: AircraftBrowserViewController {
         let alert = UIAlertController(title: "About SkyRadar",
             message: "SkyRadar shows aircraft reported by OpenSky Network. The country shown is inferred from the aircraft address. Flight data is for education and may be delayed or incomplete.",
             preferredStyle: .alert)
+        #if DEBUG
+        if store.settings.demoMode {
+            let examples: [(String, ScreenState)] = [
+                ("Preview Loading", .loading),
+                ("Preview Connection Error", .failed(.connection)),
+                ("Preview Rate Limit", .failed(.rateLimited(retryAt: nil, remaining: nil)))
+            ]
+            for (title, state) in examples {
+                alert.addAction(UIAlertAction(title: title, style: .default) { [weak self] _ in
+                    self?.showPreview(state)
+                })
+            }
+            alert.addAction(UIAlertAction(title: "Preview Launch Screen", style: .default) { [weak self] _ in
+                self?.showLaunchPreview()
+            })
+        }
+        #endif
         alert.addAction(UIAlertAction(title: "Done", style: .default))
         present(alert, animated: true)
     }
+
+    #if DEBUG
+    private func showLaunchPreview() {
+        let storyboard = UIStoryboard(name: "LaunchScreen", bundle: nil)
+        guard let screen = storyboard.instantiateInitialViewController() else { return }
+        screen.modalPresentationStyle = .fullScreen
+        screen.view.addGestureRecognizer(UITapGestureRecognizer(target: self, action: #selector(closeLaunchPreview)))
+        DispatchQueue.main.async { [weak self] in self?.present(screen, animated: false) }
+    }
+
+    @objc private func closeLaunchPreview() { dismiss(animated: false) }
+
+    private func showPreview(_ state: ScreenState) {
+        guard let tabs = tabBarController,
+              let aircraftTab = tabs.viewControllers?.dropFirst().first as? UINavigationController else { return }
+        store.preview(state)
+        aircraftTab.popToRootViewController(animated: false)
+        tabs.selectedViewController = aircraftTab
+    }
+    #endif
 }

@@ -73,7 +73,7 @@ final class RadarViewController: FilterableAircraftViewController {
         mapView.isHidden = mapSource != .live
         plotView.isHidden = !mapView.isHidden
         if mapView.isHidden {
-            plotView.configure(aircraft: points, region: mapRegion, selected: selected, source: mapSource ?? .cached)
+            plotView.configure(aircraft: points, region: mapRegion, selected: selected, source: mapSource)
         } else {
             updateAnnotations(points)
         }
