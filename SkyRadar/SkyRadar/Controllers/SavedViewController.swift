@@ -22,7 +22,7 @@ final class SavedViewController: AircraftBrowserViewController {
     override func updateScreen() {
         let saved = store.bookmarks.all
         let query = searchField.text ?? ""
-        rows = saved.filter { $0.aircraft.matches(query) }
+        rows = saved.filter { FlightRouteLookup.matches($0.aircraft, query: query) }
         available = Set(store.aircraft.map(\.icao24))
         countLabel.text = query.isEmpty ? "\(saved.count) saved aircraft" : "\(rows.count) of \(saved.count) saved aircraft"
         emptyLabel.isHidden = !rows.isEmpty
@@ -46,6 +46,11 @@ final class SavedViewController: AircraftBrowserViewController {
         sender.setTitle(aircraftTable.isEditing ? "Done" : "Edit", for: .normal)
     }
 
+    private func displaySource(for entry: SavedAircraft) -> DataSource {
+        if entry.source == .demo { return .demo }
+        return availability(of: entry) == "Available" ? .live : .cached
+    }
+
     private func availability(of record: SavedAircraft) -> String {
         guard available.contains(record.aircraft.icao24), let source = store.snapshot?.source else {
             return "Unavailable"
@@ -67,17 +72,15 @@ extension SavedViewController: UITableViewDataSource, UITableViewDelegate {
     func tableView(_ tableView: UITableView, cellForRowAt indexPath: IndexPath) -> UITableViewCell {
         guard let cell = RadarStyle.cell(in: tableView, indexPath: indexPath) else { return UITableViewCell() }
         let entry = rows[indexPath.row]
-        let sample = entry.source == .demo ? "Demo · " : ""
-        cell.configure(aircraft: entry.aircraft, settings: store.settings, saved: true,
-            statusText: availability(of: entry), noteText: sample + "Last seen · " + RadarStyle.timestamp(entry.aircraft.contactDate))
+        cell.configure(aircraft: entry.aircraft, source: displaySource(for: entry), saved: true,
+            statusText: availability(of: entry), noteText: displaySource(for: entry) == .cached ? "Last seen · " + RadarStyle.timestamp(entry.aircraft.contactDate) : nil)
         return cell
     }
 
     func tableView(_ tableView: UITableView, didSelectRowAt indexPath: IndexPath) {
         tableView.deselectRow(at: indexPath, animated: true)
         let entry = rows[indexPath.row]
-        let source: DataSource = entry.source == .demo ? .demo : (availability(of: entry) == "Available" ? .live : .cached)
-        open(entry.aircraft, source: source)
+        open(entry.aircraft, source: displaySource(for: entry))
     }
 
     func tableView(_ tableView: UITableView, commit editingStyle: UITableViewCell.EditingStyle,

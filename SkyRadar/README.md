@@ -1,6 +1,6 @@
 # SkyRadar — Live Flight Tracker
 
-SkyRadar is a native UIKit app for browsing aircraft reported by OpenSky Network, inspecting their latest measurements, and saving aircraft for later.
+SkyRadar is a native UIKit app for browsing aircraft reported by OpenSky Network, checking routes and flight times, and saving aircraft for later.
 
 - **Author** · Aldiyar Bakhtiyaruly
 - **Platform** · iPhone, portrait, iOS 17 or later. Developed with Xcode 27.0.
@@ -9,8 +9,13 @@ SkyRadar is a native UIKit app for browsing aircraft reported by OpenSky Network
 ## Features
 
 - Radar with regional MapKit browsing, heading-aware aircraft markers, selection, and a detail card.
+- Visible flights use [adsbdb](https://www.adsbdb.com/) and [HexDB](https://hexdb.io/) to look up airports. The app checks the route against the latest position before displaying it. When available, Full route fits the aircraft and the airports on the map. Yellow connects the reported airports, including a stop if provided. Callsign assignments can change. Distance is straight-line from the last reported position, not a remaining flight plan or arrival prediction.
+- Select an aircraft on Radar to see its track. A solid blue line connects up to 24 positions reported in the current session. The mint dashed segment shows a speed and course estimate for up to 120 seconds from the last position. Refresh manually or enable 60-second updates in Saved → Settings for longer observation.
+- Details loads an attributed thumbnail by ICAO24 from [Planespotters.net](https://www.planespotters.net/photo/api). Tap the photo for the original. Missing photos, offline requests and demo aircraft keep the aircraft symbol.
 - Aircraft list with status, sorting, filters, search, pull to refresh, and reusable cells.
-- Details with live map focus, bookmarks, and explicit unavailable fields.
+- Flight details shows the airline when known, the aircraft model from [HexDB](https://hexdb.io/), route, times, approximate distance progress, photo and bookmark.
+- Radar, Aircraft, Search, Saved and Flight details show departure and arrival fields. All 14 demo records have simulated times. A dash indicates missing information.
+- SkyRadar has no general live schedule feed. A single, date-limited [FS7352 timetable](https://www.flight.info/FS7352) is bundled for 2 December 2026 through 27 March 2027 in Kazakhstan time. Scheduled times do not confirm takeoff or landing. Other eligible flights show rough estimates in the phone's time zone based on straight-line distance and speed at the last report. Estimates exclude taxi, turns, delays and speed changes. Missing or stale data can leave times unavailable.
 - Regional snapshot statistics, saved aircraft, persistent units, and optional foreground refresh.
 - Clearly labeled live, cached, and bundled demo data, with loading, empty, error, and rate-limit states.
 
@@ -25,7 +30,7 @@ Live mode uses the supported anonymous OpenSky endpoint. OpenSky also documents 
 
 ## Offline defense
 
-Build once while online so Swift Collections is available on the Mac. Select **Saved → Settings → Demo Mode** or add `-SkyRadarDemo` to the scheme’s launch arguments. Pick **Switzerland**. Open **SKY214**, bookmark it, use **View on Map**, and inspect Statistics. Search for **D0000C** for the missing-data case and choose **Kazakhstan** for an empty demo region. The [defense guide](docs/defense_guide.md) includes the complete walkthrough.
+Build once while online so Swift Collections is available on the Mac. Select **Saved → Settings → Demo Mode** or add `-SkyRadarDemo` to the scheme’s launch arguments. Pick **Switzerland**. The demo radar simulates motion at 4× for two minutes. Tap Refresh to restart it. Open **SKY214**, bookmark it, use **View on Map**, and inspect Statistics. Search for **D0000C** for the missing-data case and choose **Kazakhstan** for the simulated **SKY851** flight from Almaty (ALA) to Astana (NQZ). Tap **Full route** to fit the airports or choose **On Ground** in Kazakhstan to demonstrate an empty list. The [defense guide](docs/defense_guide.md) includes the complete walkthrough.
 
 ## Architecture and study
 
@@ -38,7 +43,17 @@ The app uses MVC. Storyboards define layouts, navigation, outlets, and actions. 
 
 ## Screenshots
 
-Captured on the iPhone 18 Pro simulator. The launch image renders the actual launch storyboard in a Debug preview. The loading and error images also use labeled Debug previews.
+### Passenger view
+
+The Almaty → Astana demo shows airport codes, simulated times and flight progress. Live photos and model data depend on availability.
+
+| Selected route | Flight details | Flight list |
+| --- | --- | --- |
+| <img src="docs/screenshots/15-route.png" alt="Almaty to Astana demo flight" width="230"> | <img src="docs/screenshots/16-passenger.png" alt="Passenger view with simulated times" width="230"> | <img src="docs/screenshots/17-departures.png" alt="Flight list with departure and arrival times" width="230"> |
+
+### Original screen gallery
+
+Captured on the iPhone 18 Pro simulator before the passenger view update. The launch image renders the actual launch storyboard in a Debug preview. The loading and error images also use labeled Debug previews.
 
 | Launch | Radar | Aircraft | Details |
 | --- | --- | --- | --- |

@@ -13,12 +13,20 @@ final class RadarViewController: FilterableAircraftViewController {
     @IBOutlet private weak var planeName: UILabel!
     @IBOutlet private weak var planeStatus: UILabel!
     @IBOutlet private weak var planeSubtitle: UILabel!
-    @IBOutlet private weak var planeAltitude: UILabel!
-    @IBOutlet private weak var planeSpeed: UILabel!
-    @IBOutlet private weak var planeHeading: UILabel!
 
+    @IBOutlet private weak var metrics: RadarMetrics!
+    @IBOutlet private weak var routeRow: RouteRow!
+    @IBOutlet private weak var routeButton: UIButton!
+    @IBOutlet private weak var countsPanel: UIView!
+    private let lookup = FlightRouteLookup()
+    private lazy var routeMap = FlightRouteMap(map: mapView)
+    private var fullRoute = false
+    private var overviewCallsign: String?
     private var currentRegion: AircraftRegion?
-    private var plotted: [Aircraft] = []
+    private lazy var traffic = RadarTraffic(map: mapView)
+    private var motionTimer: Timer?
+    private var isVisible = false
+    private var lastDemoMode: Bool?
     private var selected: Aircraft?
     private var focused: (aircraft: Aircraft, source: DataSource)?
 
@@ -37,22 +45,69 @@ final class RadarViewController: FilterableAircraftViewController {
         }
     }
 
+    override func viewDidAppear(_ animated: Bool) {
+        super.viewDidAppear(animated)
+        isVisible = true
+        startMotion()
+    }
+
+    override func viewWillDisappear(_ animated: Bool) {
+        super.viewWillDisappear(animated)
+        isVisible = false
+        motionTimer?.invalidate()
+        motionTimer = nil
+    }
+
+    private func startMotion() {
+        guard isVisible, motionTimer == nil, let snapshot = store.snapshot,
+              snapshot.source != .cached, !snapshot.aircraft.isEmpty else { return }
+        let timer = Timer(timeInterval: 1.0 / 20, repeats: true) { [weak self] timer in
+            guard let self, let snapshot = self.store.snapshot, snapshot.source != .cached else {
+                timer.invalidate()
+                self?.motionTimer = nil
+                return
+            }
+            guard self.view.window?.windowScene?.activationState == .foregroundActive else { return }
+            let now = Date()
+            if self.mapView.isHidden { self.plotView.advanceDemo(to: now) }
+            else { self.traffic.advance(to: now) }
+            if now.timeIntervalSince(snapshot.fetchedAt) > Aircraft.predictionLimit + 6 {
+                timer.invalidate()
+                self.motionTimer = nil
+            }
+        }
+        motionTimer = timer
+        RunLoop.main.add(timer, forMode: .common)
+    }
+
     // MARK: - Map and selection
 
     override func updateScreen() {
         let region = store.filter.region
-        if currentRegion != region {
+        if currentRegion != region || lastDemoMode != store.settings.demoMode {
             currentRegion = region
+            lastDemoMode = store.settings.demoMode
             selected = nil
+            fullRoute = false
             focused = nil
             showRegion(region)
         }
         let rows = store.filtered
+        if let focus = focused, focus.source == .live {
+            if store.snapshot?.source == .live,
+               let latest = store.aircraft.first(where: { $0.icao24 == focus.aircraft.icao24 && $0.coordinate != nil }) {
+                focused = (latest, .live)
+                selected = latest
+            } else {
+                focused = nil
+                selected = nil
+            }
+        }
         if let selected, focused == nil {
-            self.selected = rows.first { $0.icao24 == selected.icao24 }
+            self.selected = rows.first { $0.icao24 == selected.icao24 && $0.coordinate != nil }
         }
         if selected == nil, store.snapshot?.source == .demo {
-            selected = rows.first { $0.icao24 == "d00001" && $0.coordinate != nil }
+            selected = rows.first { $0.icao24 == (region == .kazakhstan ? "d0000e" : "d00001") && $0.coordinate != nil }
         }
 
         let snapshot = store.snapshot
@@ -62,7 +117,11 @@ final class RadarViewController: FilterableAircraftViewController {
         sourceBadge.textColor = mapSource == .live ? RadarStyle.green : RadarStyle.ice
         totalLabel.text = "\(rows.count) Total"
         airborneLabel.text = "\(rows.filter { $0.status == .airborne }.count) Airborne"
-        updatedLabel.text = updatedText()
+        if fullRoute && (selected == nil || selected?.callsign != overviewCallsign || mapSource == .cached) {
+            fullRoute = false
+            showRegion(region)
+            plotView.fitRoute(false)
+        }
 
         let mapRegion = plotRegion(for: region)
         var points = rows.filter { $0.coordinate != nil }
@@ -70,13 +129,17 @@ final class RadarViewController: FilterableAircraftViewController {
             points = mapSource == snapshot?.source ? points.filter { $0.icao24 != focused.aircraft.icao24 } : []
             points.append(focused.aircraft)
         }
+        if fullRoute, let selected { points = [selected] }
         mapView.isHidden = mapSource != .live
         plotView.isHidden = !mapView.isHidden
         if mapView.isHidden {
-            plotView.configure(aircraft: points, region: mapRegion, selected: selected, source: mapSource)
+            traffic.display([], at: Date())
+            plotView.configure(aircraft: points, region: mapRegion, selected: selected, source: mapSource,
+                               demoStart: snapshot?.source == .demo ? snapshot?.fetchedAt : nil)
         } else {
-            updateAnnotations(points)
+            traffic.display(points, at: Date())
         }
+        startMotion()
         updateSelection()
     }
 
@@ -108,46 +171,80 @@ final class RadarViewController: FilterableAircraftViewController {
                 longitudeDelta: bounds.east - bounds.west)), animated: false)
     }
 
-    private func updateAnnotations(_ points: [Aircraft]) {
-        guard plotted != points else { return }
-        plotted = points
-        mapView.removeAnnotations(mapView.annotations)
-        let annotations = points.compactMap { plane -> AircraftAnnotation? in
-            guard let point = plane.coordinate else { return nil }
-            return AircraftAnnotation(aircraft: plane, coordinate: point)
+    private func updateSelection() {
+        let id = mapView.isHidden ? nil : selected?.icao24
+        traffic.showTrail(for: id, history: id.flatMap { store.tracks[$0] })
+        selectionCard.isHidden = selected == nil
+        lookup.select(selected, source: focused?.source ?? store.snapshot?.source) { [weak self] in
+            self?.displayRoute()
         }
-        mapView.addAnnotations(annotations)
+        guard let selected else { return }
+        planeStatus.text = selected.status == .airborne ? "In flight" : selected.status.rawValue
+        planeStatus.textColor = RadarStyle.statusColor(selected.status)
     }
 
-    private func updateSelection() {
-        selectionCard.isHidden = selected == nil
-        guard let selected else { return }
+    private func displayRoute() {
+        let route = lookup.route
+        routeMap.show(mapView.isHidden ? nil : route)
+        plotView.showRoute(mapView.isHidden ? route : nil)
+        routeRow.display(route)
+        routeButton.isHidden = route == nil
+        routeButton.setTitle(fullRoute ? "All aircraft" : "Full route", for: .normal)
+        countsPanel.isHidden = fullRoute
+        updatedLabel.text = updatedText()
+        guard let selected else {
+            if !mapView.isHidden, !traffic.pins.isEmpty {
+                updatedLabel.text = updatedText() + "\nTap an aircraft to see its route and flight details."
+            }
+            return
+        }
         planeName.text = selected.name
-        planeSubtitle.text = "\(selected.icao24.uppercased()) · \(selected.country)"
-        planeStatus.text = selected.status.rawValue
-        planeStatus.textColor = RadarStyle.statusColor(selected.status)
-        planeAltitude.text = store.settings.altitude(selected.barometricAltitude)
-        planeSpeed.text = store.settings.speed(selected.velocity)
-        planeHeading.text = selected.trueTrack.map { String(format: "%03.0f°", $0) } ?? "N/A"
+        let source = focused?.source ?? store.snapshot?.source ?? .cached
+        let timing = route.map { FlightTiming(plane: selected, route: $0, source: source) }
+        metrics.display(timing: timing)
+        if let route {
+            let identity = route.airline?.name
+            planeName.text = route.callsignIata ?? selected.name
+            planeSubtitle.text = [identity, timing?.shortCaption]
+                .compactMap { $0 }.joined(separator: " · ")
+            updatedLabel.text = updatedText() + (mapView.isHidden
+                ? "\nYellow: demo route · Dashes: simulation"
+                : "\nYellow: airport route · Blue: track · Dashes: estimate")
+        } else {
+            planeSubtitle.text = lookup.message
+            if !mapView.isHidden { updatedLabel.text = updatedText() + "\nBlue: reported track · Dashes: estimate" }
+        }
+    }
+
+    @IBAction private func toggleRoute(_ sender: UIButton) {
+        guard let plane = selected, let point = plane.coordinate, lookup.route != nil else { return }
+        fullRoute.toggle()
+        overviewCallsign = plane.callsign
+        if !fullRoute { focused = nil }
+        updateScreen()
+        view.layoutIfNeeded()
+        if mapView.isHidden { plotView.fitRoute(fullRoute) }
+        else if fullRoute { routeMap.fit(including: traffic.pins[plane.icao24]?.coordinate ?? point) }
+        else { showRegion(store.filter.region) }
     }
 
     func focus(on plane: Aircraft, source: DataSource) {
         guard let coordinate = plane.coordinate else { return }
         loadViewIfNeeded()
+        fullRoute = false
         updateScreen()
         focused = (plane, source)
         selected = plane
         updateScreen()
         view.layoutIfNeeded()
         if mapView.isHidden {
-            plotView.focus(on: coordinate)
+            plotView.focus(on: plotView.displayedPosition(of: plane) ?? coordinate)
         } else {
-            mapView.setRegion(MKCoordinateRegion(center: coordinate,
+            let pin = traffic.pins[plane.icao24]
+            pin?.advance(to: Date())
+            mapView.setRegion(MKCoordinateRegion(center: pin?.coordinate ?? coordinate,
                 latitudinalMeters: 55_000, longitudinalMeters: 55_000), animated: true)
-            if let annotation = mapView.annotations.compactMap({ $0 as? AircraftAnnotation })
-                .first(where: { $0.aircraft.icao24 == plane.icao24 }) {
-                mapView.selectAnnotation(annotation, animated: true)
-            }
+            if let pin { mapView.selectAnnotation(pin, animated: true) }
         }
     }
 
@@ -168,9 +265,19 @@ final class RadarViewController: FilterableAircraftViewController {
 // MARK: - Map delegate
 
 extension RadarViewController: MKMapViewDelegate {
+    func mapView(_ mapView: MKMapView, rendererFor overlay: any MKOverlay) -> MKOverlayRenderer {
+        traffic.renderer(for: overlay)
+    }
+
     func mapView(_ mapView: MKMapView, viewFor annotation: any MKAnnotation) -> MKAnnotationView? {
+        if let airport = annotation as? AirportPin { return airport.marker() }
         guard annotation is AircraftAnnotation else { return nil }
         return mapView.dequeueReusableAnnotationView(withIdentifier: "AircraftPin", for: annotation)
+    }
+
+    func mapView(_ mapView: MKMapView, didAdd views: [MKAnnotationView]) {
+        let now = Date()
+        for view in views { (view.annotation as? AircraftAnnotation)?.advance(to: now) }
     }
 
     func mapView(_ mapView: MKMapView, didSelect view: MKAnnotationView) {

@@ -18,7 +18,7 @@ struct AircraftFilter: Equatable {
     var status: Status = .all
     var maximumAltitude: Double?
     var maximumSpeed: Double?
-    var sort: Sort = .altitude
+    var sort: Sort = .name
 
     func apply(to aircraft: [Aircraft]) -> [Aircraft] {
         aircraft.filter { plane in

@@ -16,6 +16,7 @@ final class AircraftStore {
     private(set) var snapshot: AircraftSnapshot?
     private(set) var credits: Int?
     private(set) var retryAt: Date?
+    private(set) var tracks: [String: FlightTrack] = [:]
     private var blockedUntil: Date?
     private var activeRequest: (id: UUID, region: AircraftRegion, isDemo: Bool)?
     private var timer: Timer?
@@ -82,6 +83,7 @@ final class AircraftStore {
         filter = newFilter
         defaults.set(filter.region.rawValue, forKey: "region")
         guard regionChanged else { publish(); return }
+        tracks.removeAll()
         snapshot = nil
         refresh()
     }
@@ -91,6 +93,7 @@ final class AircraftStore {
         settings = newSettings
         if let data = try? JSONEncoder().encode(settings) { defaults.set(data, forKey: "settings") }
         if modeChanged {
+            tracks.removeAll()
             snapshot = nil
             refresh()
         } else {
@@ -158,6 +161,15 @@ final class AircraftStore {
         guard region == filter.region, isDemo == settings.demoMode else { return }
         switch result {
         case .success(let load):
+            if !isDemo {
+                var updated: [String: FlightTrack] = [:]
+                for plane in load.snapshot.aircraft where plane.coordinate != nil {
+                    var track = tracks[plane.icao24] ?? FlightTrack()
+                    track.record(plane)
+                    updated[plane.icao24] = track
+                }
+                tracks = updated
+            }
             snapshot = load.snapshot
             if !isDemo { credits = load.remainingCredits }
             if isDemo { bookmarks.update(from: load.snapshot) }

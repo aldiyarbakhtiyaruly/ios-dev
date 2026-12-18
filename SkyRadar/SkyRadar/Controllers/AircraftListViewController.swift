@@ -165,7 +165,7 @@ extension AircraftListViewController: UITableViewDataSource, UITableViewDelegate
     func tableView(_ tableView: UITableView, cellForRowAt indexPath: IndexPath) -> UITableViewCell {
         guard let cell = RadarStyle.cell(in: tableView, indexPath: indexPath) else { return UITableViewCell() }
         let aircraft = rows[indexPath.row]
-        cell.configure(aircraft: aircraft, settings: store.settings, saved: store.bookmarks.contains(aircraft.icao24))
+        cell.configure(aircraft: aircraft, source: store.snapshot?.source ?? .cached, saved: store.bookmarks.contains(aircraft.icao24))
         return cell
     }
 

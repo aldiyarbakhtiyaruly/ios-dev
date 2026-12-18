@@ -17,7 +17,7 @@ struct Aircraft: Codable, Equatable {
     let geometricAltitude: Double?
 
     var name: String {
-        guard let callsign, !callsign.isEmpty else { return "Unknown callsign" }
+        guard let callsign, !callsign.isEmpty else { return "Unknown flight" }
         return callsign
     }
 

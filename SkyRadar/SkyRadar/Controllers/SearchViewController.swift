@@ -47,7 +47,7 @@ final class SearchViewController: AircraftBrowserViewController {
             rows[index]?.isHidden = index >= recents.count
             terms[index]?.setTitle(index < recents.count ? recents[index] : nil, for: .normal)
         }
-        let matches = store.aircraft.filter { $0.matches(query) }
+        let matches = store.aircraft.filter { FlightRouteLookup.matches($0, query: query) }
         results = query.isEmpty ? Array(matches.prefix(8)) : matches
         resultsHeading.text = query.isEmpty ? "Suggested aircraft" : "Matching aircraft"
         resultsCount.text = "\(results.count) results"
@@ -96,7 +96,7 @@ extension SearchViewController: UITableViewDataSource, UITableViewDelegate {
     func tableView(_ tableView: UITableView, cellForRowAt indexPath: IndexPath) -> UITableViewCell {
         guard let cell = RadarStyle.cell(in: tableView, indexPath: indexPath) else { return UITableViewCell() }
         let aircraft = results[indexPath.row]
-        cell.configure(aircraft: aircraft, settings: store.settings, saved: store.bookmarks.contains(aircraft.icao24))
+        cell.configure(aircraft: aircraft, source: store.snapshot?.source ?? .cached, saved: store.bookmarks.contains(aircraft.icao24))
         return cell
     }
 

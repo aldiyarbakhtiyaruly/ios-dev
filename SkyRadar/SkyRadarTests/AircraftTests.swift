@@ -35,7 +35,7 @@ final class AircraftTests: XCTestCase {
 
     func testMissingValuesAndShortRows() throws {
         let plane = try XCTUnwrap(try aircraft().last)
-        XCTAssertEqual(plane.name, "Unknown callsign")
+        XCTAssertEqual(plane.name, "Unknown flight")
         XCTAssertEqual(plane.country, "Unknown country")
         XCTAssertNil(plane.coordinate)
         XCTAssertNil(plane.velocity)
@@ -133,7 +133,23 @@ final class AircraftTests: XCTestCase {
         XCTAssertEqual(swiss.snapshot.source, .demo)
         XCTAssertNil(swiss.remainingCredits)
         XCTAssertTrue(swiss.snapshot.aircraft.contains { $0.name == "SKY214" })
-        XCTAssertEqual(loads.last?.snapshot.aircraft.count, 0)
+        XCTAssertEqual(loads.last?.snapshot.aircraft.map(\.name), ["SKY851"])
+    }
+
+    func testEveryDemoAircraftHasTwoSimulatedTimes() throws {
+        var flights: [Aircraft] = []
+        MockAircraftService(bundle: appBundle).fetch(region: .worldwide) { result in
+            if case .success(let load) = result { flights = load.snapshot.aircraft }
+        }
+        XCTAssertEqual(flights.count, 14)
+        for aircraft in flights {
+            let route = try XCTUnwrap(FlightRoute.demo(aircraft.callsign ?? aircraft.icao24))
+            let timing = FlightTiming(plane: aircraft, route: route, source: .demo)
+            XCTAssertLessThan(try XCTUnwrap(timing.departure), try XCTUnwrap(timing.arrival))
+            XCTAssertNotEqual(timing.departureText, "—")
+            XCTAssertNotEqual(timing.arrivalText, "—")
+            XCTAssertTrue(timing.caption.contains("Demo"))
+        }
     }
 
     func testHTTPRateLimitMetadataAndErrors() throws {
